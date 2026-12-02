@@ -512,3 +512,14 @@ body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-
   header.top .tools .theme-toggle{width:29px;height:30px;flex:0 0 29px}
   header.top .tools a.pill{min-width:0;min-height:30px!important;padding:4px 6px!important;font-size:.7rem!important}
 }
+
+/* Keep auth forms scrollable and fully inside small Android screens. */
+@media(max-width:600px){
+  .auth-standalone .auth-wrap{min-height:100vh;min-height:100dvh;justify-content:flex-start;gap:0;padding:12px 12px max(16px,env(safe-area-inset-bottom))}
+  .auth-standalone .auth-panel{width:min(100%,440px);min-height:0;flex:none;padding:14px 14px 18px}
+  .auth-standalone .auth-panel .auth-brand{margin:0 0 10px;font-size:1.35rem}
+  .auth-standalone .auth-panel .auth-brand img{width:50px;height:50px}
+  .auth-standalone .auth-panel input,.auth-standalone .auth-panel select,.auth-standalone .auth-panel button{min-width:0;max-width:100%}
+  .auth-standalone .auth-panel form>.btn{width:100%}
+  .auth-standalone .auth-panel h1{font-size:clamp(1.4rem,7vw,1.8rem);overflow-wrap:anywhere}
+}
