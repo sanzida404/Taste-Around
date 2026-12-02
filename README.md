@@ -56,7 +56,7 @@ The repository is configured to deploy the existing HTML, CSS, JavaScript, data,
 Before the first production deployment:
 
 1. Import this Git repository into Vercel and use the repository root as the project root. Select **Other** as the framework preset; there is no build command and the output directory is `.`.
-2. In the Vercel project's **Storage** page, create/connect an Upstash Redis database. Its REST URL and token must be available to the function as `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (the code also accepts `KV_REST_API_URL` and `KV_REST_API_TOKEN`).
+2. In the Vercel project's **Storage** page, create/connect an Upstash Redis database. The function accepts `UPSTASH_REDIS_REST_KV_REST_API_URL` and `UPSTASH_REDIS_REST_KV_REST_API_TOKEN` from the Upstash integration, as well as the standard `KV_REST_API_URL` and `KV_REST_API_TOKEN` aliases.
 3. Add `APP_BASE_URL` with the production HTTPS domain, for example `https://your-project.vercel.app`, scoped to **Production**. Previews use their own Vercel deployment URL unless you set a Preview value too.
 4. Add `UNOSEND_API_KEY` and `UNOSEND_FROM` as Vercel environment variables if email verification should work. Do not commit real values or put them in browser files.
 5. Redeploy after adding the variables. Preview and production records are kept separately.
