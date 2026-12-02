@@ -1,0 +1,918 @@
+[
+  {
+    "country": "af",
+    "city": "Kabul",
+    "lat": 34.5553,
+    "lng": 69.2075,
+    "foods": [
+      "Pakawra",
+      "Afghan Burger",
+      "Qutab",
+      "Chalaw Kebab"
+    ]
+  },
+  {
+    "country": "ar",
+    "city": "Buenos Aires",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "foods": [
+      "Choripán",
+      "Humita",
+      "Pancho",
+      "Pizza de cancha"
+    ]
+  },
+  {
+    "country": "au",
+    "city": "Sydney",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "foods": [
+      "Sausage Sizzle",
+      "Dim Sim",
+      "Potato Cake",
+      "Prawn Roll"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Dhaka",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "foods": [
+      "Singara",
+      "Dal Puri",
+      "Jilapi"
+    ]
+  },
+  {
+    "country": "be",
+    "city": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "foods": [
+      "Belgian Frites",
+      "Mitraillette",
+      "Cuberdon",
+      "Liège Waffle"
+    ]
+  },
+  {
+    "country": "bo",
+    "city": "La Paz",
+    "lat": -16.4897,
+    "lng": -68.1193,
+    "foods": [
+      "Tucumana",
+      "Sándwich de Chola",
+      "Trancapecho",
+      "Papa Rellena"
+    ]
+  },
+  {
+    "country": "br",
+    "city": "Salvador",
+    "lat": -12.9777,
+    "lng": -38.5016,
+    "foods": [
+      "Coxinha",
+      "Acarajé",
+      "Pamonha",
+      "Bolinho de Bacalhau"
+    ]
+  },
+  {
+    "country": "kh",
+    "city": "Phnom Penh",
+    "lat": 11.5564,
+    "lng": 104.9282,
+    "foods": [
+      "Fried Tarantula",
+      "Num Pang",
+      "Mee Char",
+      "Fried Banana"
+    ]
+  },
+  {
+    "country": "ca",
+    "city": "Montreal",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "foods": [
+      "Beavertail",
+      "Montreal Smoked Meat",
+      "Halifax Donair",
+      "Steamie"
+    ]
+  },
+  {
+    "country": "cl",
+    "city": "Santiago",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "foods": [
+      "Completo",
+      "Barros Luco",
+      "Chacarero",
+      "Mote con Huesillo"
+    ]
+  },
+  {
+    "country": "cn",
+    "city": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "foods": [
+      "Tanghulu",
+      "Scallion Pancake",
+      "Stinky Tofu",
+      "Shengjian Mantou"
+    ]
+  },
+  {
+    "country": "co",
+    "city": "Cartagena",
+    "lat": 10.391,
+    "lng": -75.5144,
+    "foods": [
+      "Obleas",
+      "Patacones",
+      "Empanadas Colombianas",
+      "Carimañola"
+    ]
+  },
+  {
+    "country": "cr",
+    "city": "San José",
+    "lat": 9.9281,
+    "lng": -84.0907,
+    "foods": [
+      "Churchill",
+      "Yuca Frita",
+      "Empanadas Ticas",
+      "Tamales Ticos"
+    ]
+  },
+  {
+    "country": "ci",
+    "city": "Abidjan",
+    "lat": 5.36,
+    "lng": -4.0083,
+    "foods": [
+      "Choukouya",
+      "Attiéké",
+      "Kebab Ivoirien",
+      "Alloco with Egg"
+    ]
+  },
+  {
+    "country": "cz",
+    "city": "Prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "foods": [
+      "Trdelník",
+      "Párek v Rohlíku",
+      "Smažený Sýr",
+      "Bramborák"
+    ]
+  },
+  {
+    "country": "do",
+    "city": "Santo Domingo",
+    "lat": 18.4861,
+    "lng": -69.9312,
+    "foods": [
+      "Yaniqueque",
+      "Pastelitos",
+      "Quipe",
+      "Chimichurri Burger"
+    ]
+  },
+  {
+    "country": "ec",
+    "city": "Quito",
+    "lat": -0.1807,
+    "lng": -78.4678,
+    "foods": [
+      "Salchipapas",
+      "Choclo con Queso",
+      "Tostado",
+      "Papas con Cuero"
+    ]
+  },
+  {
+    "country": "eg",
+    "city": "Alexandria",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "foods": [
+      "Hawawshi",
+      "Kebda Iskandarani",
+      "Fiteer Meshaltet",
+      "Sugarcane Juice"
+    ]
+  },
+  {
+    "country": "et",
+    "city": "Addis Ababa",
+    "lat": 8.9806,
+    "lng": 38.7578,
+    "foods": [
+      "Kolo",
+      "Dabo Kolo",
+      "Bombolino",
+      "Tibs Sandwich"
+    ]
+  },
+  {
+    "country": "fr",
+    "city": "Nice",
+    "lat": 43.7102,
+    "lng": 7.262,
+    "foods": [
+      "Socca",
+      "Jambon-Beurre",
+      "Croque Monsieur",
+      "Galette Complète"
+    ]
+  },
+  {
+    "country": "ge",
+    "city": "Tbilisi",
+    "lat": 41.7151,
+    "lng": 44.8271,
+    "foods": [
+      "Lobiani",
+      "Chebureki",
+      "Churchkhela",
+      "Kubdari"
+    ]
+  },
+  {
+    "country": "de",
+    "city": "Berlin",
+    "lat": 52.52,
+    "lng": 13.405,
+    "foods": [
+      "Reibekuchen",
+      "Pommes Frites",
+      "Roasted Almonds",
+      "Leberkäse Semmel"
+    ]
+  },
+  {
+    "country": "gh",
+    "city": "Accra",
+    "lat": 5.6037,
+    "lng": -0.187,
+    "foods": [
+      "Bofrot",
+      "Chichinga",
+      "Hausa Koko",
+      "Meat Pie Ghana"
+    ]
+  },
+  {
+    "country": "gr",
+    "city": "Thessaloniki",
+    "lat": 40.6401,
+    "lng": 22.9444,
+    "foods": [
+      "Spanakopita",
+      "Tiropita",
+      "Loukaniko",
+      "Bougatsa"
+    ]
+  },
+  {
+    "country": "gt",
+    "city": "Guatemala City",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "foods": [
+      "Garnachas",
+      "Shucos",
+      "Chuchitos",
+      "Tamales Colorados"
+    ]
+  },
+  {
+    "country": "hn",
+    "city": "Tegucigalpa",
+    "lat": 14.0723,
+    "lng": -87.1921,
+    "foods": [
+      "Yuca con Chicharrón",
+      "Tajadas",
+      "Enchiladas Hondureñas",
+      "Baleada Especial"
+    ]
+  },
+  {
+    "country": "hu",
+    "city": "Budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "foods": [
+      "Kürtőskalács",
+      "Palacsinta",
+      "Kolbász",
+      "Töltött Lángos"
+    ]
+  },
+  {
+    "country": "in",
+    "city": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "foods": [
+      "Chole Bhature",
+      "Dabeli",
+      "Kathi Roll",
+      "Samosa Chaat"
+    ]
+  },
+  {
+    "country": "id",
+    "city": "Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "foods": [
+      "Martabak Telur",
+      "Bakso",
+      "Pisang Goreng",
+      "Siomay"
+    ]
+  },
+  {
+    "country": "ie",
+    "city": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "foods": [
+      "Chicken Fillet Roll",
+      "Breakfast Roll",
+      "Blaa Sandwich",
+      "Tayto Crisp Sandwich"
+    ]
+  },
+  {
+    "country": "it",
+    "city": "Palermo",
+    "lat": 38.1157,
+    "lng": 13.3615,
+    "foods": [
+      "Supplì",
+      "Focaccia Barese",
+      "Porchetta Sandwich",
+      "Pizza al Taglio"
+    ]
+  },
+  {
+    "country": "jm",
+    "city": "Kingston",
+    "lat": 17.9712,
+    "lng": -76.7936,
+    "foods": [
+      "Pepper Shrimp",
+      "Coco Bread",
+      "Roast Corn",
+      "Festival Dumpling"
+    ]
+  },
+  {
+    "country": "jp",
+    "city": "Osaka",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "foods": [
+      "Monjayaki",
+      "Yakitori",
+      "Gyoza",
+      "Karaage"
+    ]
+  },
+  {
+    "country": "jo",
+    "city": "Amman",
+    "lat": 31.9454,
+    "lng": 35.9284,
+    "foods": [
+      "Kunafa",
+      "Musakhan Roll",
+      "Arayes",
+      "Shawarma Saj"
+    ]
+  },
+  {
+    "country": "ke",
+    "city": "Nairobi",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "foods": [
+      "Smokie Pasua",
+      "Viazi Karai",
+      "Bhajia",
+      "Roasted Maize"
+    ]
+  },
+  {
+    "country": "la",
+    "city": "Vientiane",
+    "lat": 17.9757,
+    "lng": 102.6331,
+    "foods": [
+      "Khao Jee Pâté",
+      "Sai Oua",
+      "Khai Paen",
+      "Nem Khao"
+    ]
+  },
+  {
+    "country": "lb",
+    "city": "Beirut",
+    "lat": 33.8938,
+    "lng": 35.5018,
+    "foods": [
+      "Manoushe",
+      "Ka'ak",
+      "Sfeeha",
+      "Saj Bread Wrap"
+    ]
+  },
+  {
+    "country": "my",
+    "city": "Penang",
+    "lat": 5.4141,
+    "lng": 100.3288,
+    "foods": [
+      "Char Kway Teow",
+      "Roti John",
+      "Popiah",
+      "Keropok Lekor"
+    ]
+  },
+  {
+    "country": "mx",
+    "city": "Puebla",
+    "lat": 19.0414,
+    "lng": -98.2063,
+    "foods": [
+      "Quesadilla",
+      "Sopes",
+      "Tortas",
+      "Tlacoyos"
+    ]
+  },
+  {
+    "country": "ma",
+    "city": "Marrakech",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "foods": [
+      "Harira",
+      "Maakouda",
+      "Snail Soup",
+      "Bocadillo Moroccan"
+    ]
+  },
+  {
+    "country": "mm",
+    "city": "Yangon",
+    "lat": 16.8409,
+    "lng": 96.1735,
+    "foods": [
+      "Mont Lin Maya",
+      "Be-u Kyaw",
+      "Kyay Oh",
+      "Burmese Fried Tofu"
+    ]
+  },
+  {
+    "country": "np",
+    "city": "Kathmandu",
+    "lat": 27.7172,
+    "lng": 85.324,
+    "foods": [
+      "Chatamari",
+      "Chatpate",
+      "Samosa Chaat",
+      "Sel Roti"
+    ]
+  },
+  {
+    "country": "nl",
+    "city": "Amsterdam",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "foods": [
+      "Patat",
+      "Bitterballen",
+      "Kroket",
+      "Haring Sandwich"
+    ]
+  },
+  {
+    "country": "nz",
+    "city": "Auckland",
+    "lat": -36.8509,
+    "lng": 174.7645,
+    "foods": [
+      "Sausage Roll",
+      "Hot Chips",
+      "Pineapple Lumps",
+      "Whitebait Fritter"
+    ]
+  },
+  {
+    "country": "ng",
+    "city": "Lagos",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "foods": [
+      "Boli",
+      "Chin Chin",
+      "Kilishi",
+      "Nigerian Meat Pie"
+    ]
+  },
+  {
+    "country": "pk",
+    "city": "Karachi",
+    "lat": 24.8607,
+    "lng": 67.0011,
+    "foods": [
+      "Chana Chaat",
+      "Dahi Bhalla",
+      "Kata-Kat",
+      "Bun Kabab with Egg"
+    ]
+  },
+  {
+    "country": "pa",
+    "city": "Panama City",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "foods": [
+      "Raspao",
+      "Carimañola",
+      "Patacones",
+      "Hojaldre with Sausage"
+    ]
+  },
+  {
+    "country": "pe",
+    "city": "Lima",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "foods": [
+      "Salchipapas",
+      "Choclo con Queso",
+      "Empanadas Peruanas",
+      "Papa Rellena Peruana"
+    ]
+  },
+  {
+    "country": "ph",
+    "city": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "foods": [
+      "Balut",
+      "Turon",
+      "Fish Balls",
+      "Proben"
+    ]
+  },
+  {
+    "country": "pl",
+    "city": "Kraków",
+    "lat": 50.0647,
+    "lng": 19.945,
+    "foods": [
+      "Obwarzanek Krakowski",
+      "Oscypek",
+      "Pączki",
+      "Zapiekanka Krakowska"
+    ]
+  },
+  {
+    "country": "pt",
+    "city": "Lisbon",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "foods": [
+      "Prego no Pão",
+      "Chouriço Assado",
+      "Pastel de Bacalhau",
+      "Bifana Lisboeta"
+    ]
+  },
+  {
+    "country": "ro",
+    "city": "Bucharest",
+    "lat": 44.4268,
+    "lng": 26.1025,
+    "foods": [
+      "Gogoși",
+      "Covrigi",
+      "Plăcinte",
+      "Mici cu Muștar"
+    ]
+  },
+  {
+    "country": "sn",
+    "city": "Dakar",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "foods": [
+      "Dibi",
+      "Accara",
+      "Sandwich Tapalapa",
+      "Fataya Dakar"
+    ]
+  },
+  {
+    "country": "za",
+    "city": "Cape Town",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "foods": [
+      "Gatsby",
+      "Kota",
+      "Samoosa",
+      "Magwinya"
+    ]
+  },
+  {
+    "country": "kr",
+    "city": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "foods": [
+      "Sundae",
+      "Gyeran-ppang",
+      "Twigim",
+      "Odeng Skewer"
+    ]
+  },
+  {
+    "country": "es",
+    "city": "Madrid",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "foods": [
+      "Patatas Bravas",
+      "Croquetas",
+      "Bocadillo de Calamares",
+      "Pimientos de Padrón"
+    ]
+  },
+  {
+    "country": "lk",
+    "city": "Colombo",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "foods": [
+      "Isso Wade",
+      "Fish Cutlet",
+      "Achcharu",
+      "Egg Hopper"
+    ]
+  },
+  {
+    "country": "se",
+    "city": "Stockholm",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "foods": [
+      "Korv med Bröd",
+      "Kebabrulle",
+      "Skolebolle",
+      "Räkmacka"
+    ]
+  },
+  {
+    "country": "tw",
+    "city": "Tainan",
+    "lat": 22.9999,
+    "lng": 120.2269,
+    "foods": [
+      "Coffin Bread",
+      "Bah-uân",
+      "Ageh",
+      "Taiwanese Scallion Pancake"
+    ]
+  },
+  {
+    "country": "tz",
+    "city": "Dar es Salaam",
+    "lat": -6.7924,
+    "lng": 39.2083,
+    "foods": [
+      "Chipsi Mayai",
+      "Mishkaki",
+      "Zanzibar Pizza",
+      "Vitumbua"
+    ]
+  },
+  {
+    "country": "th",
+    "city": "Bangkok",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "foods": [
+      "Pad See Ew",
+      "Hoi Tod",
+      "Roti Gluay",
+      "Tod Mun Pla"
+    ]
+  },
+  {
+    "country": "tr",
+    "city": "Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "foods": [
+      "Lahmacun",
+      "Balık Ekmek",
+      "Midye Dolma",
+      "Kokoreç"
+    ]
+  },
+  {
+    "country": "gb",
+    "city": "London",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "foods": [
+      "Cornish Pasty",
+      "Chip Butty",
+      "Jacket Potato",
+      "Pork Pie"
+    ]
+  },
+  {
+    "country": "us",
+    "city": "New York",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "foods": [
+      "Corn Dog",
+      "Soft Pretzel",
+      "Po' Boy",
+      "Philly Cheesesteak"
+    ]
+  },
+  {
+    "country": "uy",
+    "city": "Montevideo",
+    "lat": -34.9011,
+    "lng": -56.1645,
+    "foods": [
+      "Pizza a la Pala",
+      "Figazza",
+      "Empanada Uruguaya",
+      "Choripán Uruguayo"
+    ]
+  },
+  {
+    "country": "uz",
+    "city": "Samarkand",
+    "lat": 39.6542,
+    "lng": 66.9597,
+    "foods": [
+      "Pumpkin Samsa",
+      "Hasip",
+      "Non",
+      "Shashlik Uzbek"
+    ]
+  },
+  {
+    "country": "ve",
+    "city": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036,
+    "foods": [
+      "Tequeños",
+      "Pepito",
+      "Cachapa",
+      "Empanada Venezolana"
+    ]
+  },
+  {
+    "country": "vn",
+    "city": "Ho Chi Minh City",
+    "lat": 10.8231,
+    "lng": 106.6297,
+    "foods": [
+      "Bột Chiên",
+      "Bánh Tráng Nướng",
+      "Nem Rán",
+      "Gỏi Cuốn"
+    ]
+  },
+  {
+    "country": "tn",
+    "city": "Tunis",
+    "lat": 36.8065,
+    "lng": 10.1815,
+    "foods": [
+      "Mlawi",
+      "Brik à l'œuf",
+      "Fricassé Tunisien",
+      "Lablabi"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Dhaka",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "foods": [
+      "Piyaju",
+      "Beguni",
+      "Alur Chop",
+      "Ghugni",
+      "Dal Puri",
+      "Jali Kebab"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Chattogram",
+    "lat": 22.3569,
+    "lng": 91.7832,
+    "foods": [
+      "Patenga Grilled Fish",
+      "Chittagong Roast Corn"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Sylhet",
+    "lat": 24.8949,
+    "lng": 91.8687,
+    "foods": []
+  },
+  {
+    "country": "bd",
+    "city": "Sreemangal",
+    "lat": 24.3065,
+    "lng": 91.7296,
+    "foods": [
+      "Seven-Layer Tea",
+      "Lemon Tea"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Rajshahi",
+    "lat": 24.3745,
+    "lng": 88.6042,
+    "foods": [
+      "Kalai Ruti"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Rangpur",
+    "lat": 25.7439,
+    "lng": 89.2752,
+    "foods": [
+      "Chitoi Pitha",
+      "Bhapa Pitha"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Cox's Bazar",
+    "lat": 21.4272,
+    "lng": 92.0058,
+    "foods": [
+      "Cox's Bazar Grilled Prawns",
+      "Beachside Grilled Corn"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Khulna",
+    "lat": 22.8456,
+    "lng": 89.5403,
+    "foods": [
+      "Khulna Fried Prawn",
+      "Khulna Street Jhalmuri"
+    ]
+  },
+  {
+    "country": "bd",
+    "city": "Barishal",
+    "lat": 22.701,
+    "lng": 90.3535,
+    "foods": [
+      "Muri Makha"
+    ]
+  }
+]

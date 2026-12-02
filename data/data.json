@@ -1,0 +1,879 @@
+{
+ "note": "Demonstration data. City coordinates are representative city centres, not verified vendor locations.",
+ "countries": [
+  {
+   "id": "bd",
+   "name": "Bangladesh",
+   "local": "বাংলাদেশ",
+   "continent": "Asia",
+   "flag": "🇧🇩",
+   "lat": 23.685,
+   "lng": 90.356,
+   "zoom": 7,
+   "overview": "A delta nation where street snacks are tangy, spicy and sold from carts at every corner.",
+   "culture": "Evening snack carts, school-gate vendors and riverside stalls make tangy, chilli-and-tamarind flavours part of daily life.",
+   "cities": [
+    "Dhaka"
+   ]
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "local": "日本",
+   "continent": "Asia",
+   "flag": "🇯🇵",
+   "lat": 36.2,
+   "lng": 138.25,
+   "zoom": 5,
+   "overview": "Festival stalls (yatai) and market streets serve precise, comforting griddle-cooked foods.",
+   "culture": "Matsuri festivals and Osaka's food streets built a culture of grilled, battered and sauced street snacks.",
+   "cities": [
+    "Osaka",
+    "Tokyo"
+   ]
+  },
+  {
+   "id": "th",
+   "name": "Thailand",
+   "local": "ประเทศไทย",
+   "continent": "Asia",
+   "flag": "🇹🇭",
+   "lat": 15.87,
+   "lng": 100.99,
+   "zoom": 6,
+   "overview": "Night markets and roadside woks balance sweet, sour, salty and spicy in every dish.",
+   "culture": "Night markets are social spaces: wok stations, grills and dessert stalls feed neighbourhoods late into the evening.",
+   "cities": [
+    "Bangkok"
+   ]
+  },
+  {
+   "id": "mx",
+   "name": "Mexico",
+   "local": "México",
+   "continent": "North America",
+   "flag": "🇲🇽",
+   "lat": 23.63,
+   "lng": -102.55,
+   "zoom": 5,
+   "overview": "Corn, chilli and lime shape a street-food tradition of tacos, antojitos and market stalls.",
+   "culture": "Antojitos ('little cravings') are sold in plazas and markets, built around corn, salsas and fresh toppings.",
+   "cities": [
+    "Mexico City"
+   ]
+  }
+ ],
+ "foods": [
+  {
+   "id": "fuchka",
+   "name": "Fuchka",
+   "local": "ফুচকা",
+   "country": "bd",
+   "city": "Dhaka",
+   "lat": 23.8103,
+   "lng": 90.4125,
+   "category": "Snack",
+   "veg": true,
+   "prep": 25,
+   "cook": 15,
+   "difficulty": "Medium",
+   "servings": 4,
+   "emoji": "🥟",
+   "desc": "Crisp hollow shells filled with spiced chickpea-potato mash and dunked in tangy tamarind water.",
+   "culture": "A staple of evening street stalls and school-gate vendors across Bangladesh.",
+   "ingredients": [
+    {
+     "n": "Fuchka shells (ready-made)",
+     "q": 24,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Boiled chickpeas",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Boiled potato",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Tamarind pulp",
+     "q": 60,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Water",
+     "q": 600,
+     "u": "ml",
+     "t": "l"
+    },
+    {
+     "n": "Roasted cumin powder",
+     "q": 1.5,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Green chilli, chopped",
+     "q": 2,
+     "u": "pcs",
+     "t": "s"
+    },
+    {
+     "n": "Salt",
+     "q": 1.5,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Coriander leaves",
+     "q": 20,
+     "u": "g",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Mash potato with chickpeas, chilli, half the cumin and salt.",
+     "s": 0
+    },
+    {
+     "t": "Mix tamarind pulp with water, remaining cumin and salt; strain and chill.",
+     "s": 600
+    },
+    {
+     "t": "Crack each shell, fill with mash and top with coriander.",
+     "s": 0
+    },
+    {
+     "t": "Serve immediately with the tamarind water for dunking.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Gluten (shells)"
+   ],
+   "variations": "Chotpoti-style filling with egg is common in some areas.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "jhalmuri",
+   "name": "Jhalmuri",
+   "local": "ঝালমুড়ি",
+   "country": "bd",
+   "city": "Dhaka",
+   "lat": 23.8103,
+   "lng": 90.4125,
+   "category": "Snack",
+   "veg": true,
+   "prep": 10,
+   "cook": 0,
+   "difficulty": "Easy",
+   "servings": 2,
+   "emoji": "🍿",
+   "desc": "Puffed rice tossed with onion, chilli, mustard oil and crunchy toppings.",
+   "culture": "Sold from decorated tins by walking vendors, often at parks and riverfronts.",
+   "ingredients": [
+    {
+     "n": "Puffed rice",
+     "q": 120,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Onion, chopped",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Tomato, chopped",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Green chilli",
+     "q": 2,
+     "u": "pcs",
+     "t": "s"
+    },
+    {
+     "n": "Mustard oil",
+     "q": 1,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Peanuts",
+     "q": 40,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Chanachur",
+     "q": 40,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Salt",
+     "q": 0.5,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Lemon juice",
+     "q": 1,
+     "u": "tbsp",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Combine onion, tomato, chilli and peanuts in a bowl.",
+     "s": 0
+    },
+    {
+     "t": "Add mustard oil, salt and lemon juice and mix.",
+     "s": 0
+    },
+    {
+     "t": "Fold in puffed rice and chanachur just before serving so it stays crisp.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Peanuts",
+    "May contain gluten (chanachur)"
+   ],
+   "variations": "Some vendors add boiled chickpeas or coconut slices.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "chotpoti",
+   "name": "Chotpoti",
+   "local": "চটপটি",
+   "country": "bd",
+   "city": "Dhaka",
+   "lat": 23.8103,
+   "lng": 90.4125,
+   "category": "Snack",
+   "veg": false,
+   "prep": 20,
+   "cook": 30,
+   "difficulty": "Medium",
+   "servings": 4,
+   "emoji": "🍲",
+   "desc": "Spiced yellow-pea and potato chaat topped with egg, onion and tamarind.",
+   "culture": "A tangy, warming plate popular at street corners from late afternoon.",
+   "ingredients": [
+    {
+     "n": "Dried yellow peas, soaked",
+     "q": 250,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Potato, boiled",
+     "q": 2,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Boiled eggs",
+     "q": 4,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Tamarind pulp",
+     "q": 40,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Roasted cumin powder",
+     "q": 1,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Onion, chopped",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Green chilli",
+     "q": 2,
+     "u": "pcs",
+     "t": "s"
+    },
+    {
+     "n": "Salt",
+     "q": 1.5,
+     "u": "tsp",
+     "t": "s"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Boil peas until very soft.",
+     "s": 1500
+    },
+    {
+     "t": "Mash lightly with potato, cumin, salt and tamarind.",
+     "s": 0
+    },
+    {
+     "t": "Serve topped with egg, onion and chilli.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Egg"
+   ],
+   "variations": "Fuchka-style serving with crushed crisps is common.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "takoyaki",
+   "name": "Takoyaki",
+   "local": "たこ焼き",
+   "country": "jp",
+   "city": "Osaka",
+   "lat": 34.6687,
+   "lng": 135.5019,
+   "category": "Griddled",
+   "veg": false,
+   "prep": 30,
+   "cook": 15,
+   "difficulty": "Hard",
+   "servings": 4,
+   "emoji": "🐙",
+   "desc": "Savoury octopus-filled batter balls cooked in a special pan and topped with sauce and mayo.",
+   "culture": "Strongly associated with Osaka and festival stalls.",
+   "ingredients": [
+    {
+     "n": "Plain flour",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Dashi stock",
+     "q": 600,
+     "u": "ml",
+     "t": "l"
+    },
+    {
+     "n": "Eggs",
+     "q": 2,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Cooked octopus, diced",
+     "q": 150,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Spring onion",
+     "q": 40,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Tempura scraps (tenkasu)",
+     "q": 30,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Takoyaki sauce",
+     "q": 4,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Mayonnaise",
+     "q": 3,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Salt",
+     "q": 0.5,
+     "u": "tsp",
+     "t": "s"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Whisk flour, dashi, eggs and salt into a thin batter.",
+     "s": 0
+    },
+    {
+     "t": "Heat an oiled takoyaki pan; fill moulds with batter.",
+     "s": 0
+    },
+    {
+     "t": "Add octopus, spring onion and tenkasu to each.",
+     "s": 0
+    },
+    {
+     "t": "Turn with picks as they set until round and golden.",
+     "s": 600
+    },
+    {
+     "t": "Top with sauce and mayonnaise.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Gluten",
+    "Egg",
+    "Shellfish/mollusc"
+   ],
+   "variations": "Cheese or sausage fillings are modern variations.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "yakisoba",
+   "name": "Yakisoba",
+   "local": "焼きそば",
+   "country": "jp",
+   "city": "Tokyo",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "category": "Noodles",
+   "veg": false,
+   "prep": 15,
+   "cook": 10,
+   "difficulty": "Easy",
+   "servings": 2,
+   "emoji": "🍜",
+   "desc": "Stir-fried wheat noodles with cabbage, pork and tangy-sweet sauce.",
+   "culture": "A festival-stall classic across Japan.",
+   "ingredients": [
+    {
+     "n": "Yakisoba noodles",
+     "q": 300,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Cabbage, shredded",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Pork belly, sliced",
+     "q": 150,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Carrot",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Yakisoba sauce",
+     "q": 4,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Vegetable oil",
+     "q": 1,
+     "u": "tbsp",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Fry pork in oil until browned.",
+     "s": 300
+    },
+    {
+     "t": "Add vegetables and stir-fry briefly.",
+     "s": 180
+    },
+    {
+     "t": "Add noodles and a splash of water, loosen them.",
+     "s": 0
+    },
+    {
+     "t": "Pour in sauce and toss until glossy.",
+     "s": 120
+    }
+   ],
+   "allergens": [
+    "Gluten",
+    "Soy"
+   ],
+   "variations": "Vegetarian version omits pork.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "padthai",
+   "name": "Pad Thai",
+   "local": "ผัดไทย",
+   "country": "th",
+   "city": "Bangkok",
+   "lat": 13.7563,
+   "lng": 100.5018,
+   "category": "Noodles",
+   "veg": false,
+   "prep": 20,
+   "cook": 10,
+   "difficulty": "Medium",
+   "servings": 2,
+   "emoji": "🍤",
+   "desc": "Stir-fried rice noodles with tamarind sauce, egg, tofu and peanuts.",
+   "culture": "A national dish popularised through street vendors.",
+   "ingredients": [
+    {
+     "n": "Rice noodles, soaked",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Shrimp",
+     "q": 150,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Eggs",
+     "q": 2,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Firm tofu, diced",
+     "q": 100,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Tamarind paste",
+     "q": 2,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Fish sauce",
+     "q": 2,
+     "u": "tbsp",
+     "t": "s"
+    },
+    {
+     "n": "Palm sugar",
+     "q": 2,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Crushed peanuts",
+     "q": 3,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Bean sprouts",
+     "q": 100,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Lime",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Mix tamarind, fish sauce and sugar into a sauce.",
+     "s": 0
+    },
+    {
+     "t": "Stir-fry shrimp and tofu in a hot wok.",
+     "s": 180
+    },
+    {
+     "t": "Add noodles and sauce; toss until absorbed.",
+     "s": 180
+    },
+    {
+     "t": "Push aside, scramble eggs, then combine.",
+     "s": 0
+    },
+    {
+     "t": "Finish with sprouts, peanuts and lime.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Shellfish",
+    "Egg",
+    "Peanuts",
+    "Fish sauce"
+   ],
+   "variations": "Vegetarian version uses soy sauce instead of fish sauce.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "mangostickyrice",
+   "name": "Mango Sticky Rice",
+   "local": "ข้าวเหนียวมะม่วง",
+   "country": "th",
+   "city": "Bangkok",
+   "lat": 13.7563,
+   "lng": 100.5018,
+   "category": "Dessert",
+   "veg": true,
+   "prep": 15,
+   "cook": 30,
+   "difficulty": "Easy",
+   "servings": 4,
+   "emoji": "🥭",
+   "desc": "Sweet coconut sticky rice served with ripe mango.",
+   "culture": "A classic seasonal dessert at Thai night markets.",
+   "ingredients": [
+    {
+     "n": "Glutinous rice, soaked",
+     "q": 300,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Coconut milk",
+     "q": 400,
+     "u": "ml",
+     "t": "l"
+    },
+    {
+     "n": "Sugar",
+     "q": 4,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Salt",
+     "q": 0.5,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Ripe mangoes",
+     "q": 2,
+     "u": "pcs",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Steam soaked rice until tender.",
+     "s": 1500
+    },
+    {
+     "t": "Warm coconut milk with sugar and salt.",
+     "s": 0
+    },
+    {
+     "t": "Fold most of the coconut milk into the hot rice and rest.",
+     "s": 600
+    },
+    {
+     "t": "Serve with sliced mango and the remaining sauce.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Tree-nut-free but check coconut sensitivity"
+   ],
+   "variations": "Mung-bean topping is a common addition.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "tacos",
+   "name": "Tacos al Pastor",
+   "local": "Tacos al pastor",
+   "country": "mx",
+   "city": "Mexico City",
+   "lat": 19.4326,
+   "lng": -99.1332,
+   "category": "Grilled",
+   "veg": false,
+   "prep": 30,
+   "cook": 20,
+   "difficulty": "Medium",
+   "servings": 4,
+   "emoji": "🌮",
+   "desc": "Marinated pork in corn tortillas with pineapple, onion and coriander.",
+   "culture": "A Mexico City icon shaped by Lebanese immigrant spit-roasting traditions.",
+   "ingredients": [
+    {
+     "n": "Pork shoulder, thin slices",
+     "q": 600,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Dried guajillo chillies",
+     "q": 3,
+     "u": "pcs",
+     "t": "s"
+    },
+    {
+     "n": "Pineapple",
+     "q": 200,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "White vinegar",
+     "q": 3,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Garlic cloves",
+     "q": 3,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Corn tortillas",
+     "q": 16,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Onion, chopped",
+     "q": 1,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Coriander",
+     "q": 20,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Salt",
+     "q": 1,
+     "u": "tsp",
+     "t": "s"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Blend soaked chillies, vinegar, garlic and half the pineapple into a marinade.",
+     "s": 0
+    },
+    {
+     "t": "Marinate pork for at least one hour.",
+     "s": 3600
+    },
+    {
+     "t": "Sear pork in a hot pan until charred at the edges.",
+     "s": 600
+    },
+    {
+     "t": "Warm tortillas; fill with pork, pineapple, onion and coriander.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "None major; check chilli heat"
+   ],
+   "variations": "Vegetarian versions use mushrooms.",
+   "status": "demonstration data"
+  },
+  {
+   "id": "elotes",
+   "name": "Elotes",
+   "local": "Elotes",
+   "country": "mx",
+   "city": "Mexico City",
+   "lat": 19.4326,
+   "lng": -99.1332,
+   "category": "Grilled",
+   "veg": true,
+   "prep": 10,
+   "cook": 15,
+   "difficulty": "Easy",
+   "servings": 4,
+   "emoji": "🌽",
+   "desc": "Grilled corn with mayo, cheese, chilli and lime.",
+   "culture": "A plaza and market favourite sold from carts.",
+   "ingredients": [
+    {
+     "n": "Corn on the cob",
+     "q": 4,
+     "u": "pcs",
+     "t": "l"
+    },
+    {
+     "n": "Mayonnaise",
+     "q": 4,
+     "u": "tbsp",
+     "t": "l"
+    },
+    {
+     "n": "Cotija cheese",
+     "q": 60,
+     "u": "g",
+     "t": "l"
+    },
+    {
+     "n": "Chilli powder",
+     "q": 1,
+     "u": "tsp",
+     "t": "s"
+    },
+    {
+     "n": "Lime",
+     "q": 2,
+     "u": "pcs",
+     "t": "l"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Grill corn, turning, until charred in places.",
+     "s": 600
+    },
+    {
+     "t": "Brush with mayonnaise.",
+     "s": 0
+    },
+    {
+     "t": "Roll in cheese and sprinkle with chilli; squeeze lime over.",
+     "s": 0
+    }
+   ],
+   "allergens": [
+    "Dairy",
+    "Egg"
+   ],
+   "variations": "Esquites serve the same toppings in a cup.",
+   "status": "demonstration data"
+  }
+ ]
+}

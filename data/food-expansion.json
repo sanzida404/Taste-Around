@@ -1,0 +1,3661 @@
+[
+  {
+    "country": {
+      "id": "pk",
+      "name": "Pakistan",
+      "local": "پاکستان",
+      "continent": "Asia",
+      "flag": "🇵🇰",
+      "lat": 30.3753,
+      "lng": 69.3451,
+      "zoom": 5,
+      "overview": "Busy bazaars and roadside stalls serve bold, filling snacks.",
+      "culture": "Karachi bun kebab vendors press spiced patties with egg and chutney into soft buns.",
+      "cities": [
+        "Karachi"
+      ]
+    },
+    "id": "bun-kebab",
+    "name": "Bun Kebab",
+    "local": "بن کباب",
+    "city": "Karachi",
+    "lat": 24.8607,
+    "lng": 67.0011,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🍔",
+    "desc": "A soft bun layered with a crisp spiced patty, egg, chutney and sliced onion.",
+    "culture": "A much-loved Karachi street sandwich, cooked to order on a flat griddle.",
+    "ingredients": [
+      "Burger buns",
+      "Beef or lentil patties",
+      "Eggs",
+      "Green chutney",
+      "Sliced onion",
+      "Neutral oil"
+    ],
+    "steps": [
+      "Cook the patties on a lightly oiled griddle until browned and hot through.",
+      "Fry an egg for each sandwich and warm the split buns on the griddle.",
+      "Spread chutney on the buns; add patty, egg and onion, then serve hot."
+    ],
+    "photoSearch": "bun kebab Karachi Pakistan street food"
+  },
+  {
+    "country": {
+      "id": "lk",
+      "name": "Sri Lanka",
+      "local": "ශ්‍රී ලංකාව",
+      "continent": "Asia",
+      "flag": "🇱🇰",
+      "lat": 7.8731,
+      "lng": 80.7718,
+      "zoom": 6,
+      "overview": "Street kitchens turn flatbread, vegetables and curry into quick wok-fried meals.",
+      "culture": "Colombo kottu shops chop godamba roti on a hot steel plate in a rhythmic, distinctive sound.",
+      "cities": [
+        "Colombo"
+      ]
+    },
+    "id": "kottu-roti",
+    "name": "Kottu Roti",
+    "local": "කොත්තු රොටි",
+    "city": "Colombo",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "category": "Noodles",
+    "veg": false,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🍛",
+    "desc": "Chopped flatbread stir-fried with vegetables, egg and aromatic curry spices.",
+    "culture": "A lively late-night street-food favourite, often made to order on a hot metal griddle.",
+    "ingredients": [
+      "Chopped godamba roti or flatbread",
+      "Shredded cabbage and carrot",
+      "Eggs",
+      "Sliced onion",
+      "Curry powder",
+      "Chilli sauce"
+    ],
+    "steps": [
+      "Stir-fry onion and vegetables on a hot oiled griddle until just tender.",
+      "Add chopped flatbread and curry spices; chop and toss together.",
+      "Fold in beaten egg and cook until set; serve with curry gravy if available."
+    ],
+    "photoSearch": "kottu roti Colombo Sri Lanka street food"
+  },
+  {
+    "country": {
+      "id": "af",
+      "name": "Afghanistan",
+      "local": "افغانستان",
+      "continent": "Asia",
+      "flag": "🇦🇫",
+      "lat": 33.9391,
+      "lng": 67.71,
+      "zoom": 5,
+      "overview": "Bakeries and neighbourhood vendors make filled flatbreads for a quick snack.",
+      "culture": "Bolani is a thin Afghan flatbread filled with vegetables, cooked on a griddle and shared warm.",
+      "cities": [
+        "Kabul"
+      ]
+    },
+    "id": "bolani",
+    "name": "Bolani",
+    "local": "بولانی",
+    "city": "Kabul",
+    "lat": 34.5553,
+    "lng": 69.2075,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "A thin pan-fried flatbread folded around a savoury potato, scallion or greens filling.",
+    "culture": "Bolani is sold by Afghan bakeries and vendors, often paired with chutney or yoghurt.",
+    "ingredients": [
+      "Wheat flour",
+      "Warm water",
+      "Boiled potato",
+      "Scallions",
+      "Coriander",
+      "Oil",
+      "Salt"
+    ],
+    "steps": [
+      "Mix flour, water and salt into a soft dough; rest, then divide and roll thin.",
+      "Mash potato with scallions, coriander and seasoning; spread over half of each round.",
+      "Fold and seal, then pan-fry in a little oil until browned on both sides."
+    ],
+    "photoSearch": "Afghan bolani street food Kabul"
+  },
+  {
+    "country": {
+      "id": "lb",
+      "name": "Lebanon",
+      "local": "لبنان",
+      "continent": "Asia",
+      "flag": "🇱🇧",
+      "lat": 33.8547,
+      "lng": 35.8623,
+      "zoom": 8,
+      "overview": "Bakeries and street ovens serve warm flatbreads topped with herbs and cheese.",
+      "culture": "Manakish is a quick bakery breakfast in Beirut, traditionally baked with za'atar or cheese.",
+      "cities": [
+        "Beirut"
+      ]
+    },
+    "id": "manakish",
+    "name": "Manakish",
+    "local": "مناقيش",
+    "city": "Beirut",
+    "lat": 33.8938,
+    "lng": 35.5018,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 25,
+    "cook": 15,
+    "emoji": "🫓",
+    "desc": "Soft flatbread topped with fragrant za'atar and olive oil, baked until golden.",
+    "culture": "Often eaten warm from neighbourhood bakeries, manakish is a familiar breakfast and street snack.",
+    "ingredients": [
+      "Flatbread dough",
+      "Za'atar",
+      "Olive oil",
+      "Optional akkawi or mozzarella cheese"
+    ],
+    "steps": [
+      "Heat the oven to 230°C and place a baking tray inside to warm.",
+      "Mix za'atar with olive oil and spread over rolled dough; add cheese if desired.",
+      "Bake on the hot tray until the edges are golden and serve warm."
+    ],
+    "photoSearch": "manakish zaatar Beirut Lebanon"
+  },
+  {
+    "country": {
+      "id": "jo",
+      "name": "Jordan",
+      "local": "الأردن",
+      "continent": "Asia",
+      "flag": "🇯🇴",
+      "lat": 30.5852,
+      "lng": 36.2384,
+      "zoom": 7,
+      "overview": "Market stalls serve falafel, breads and other quick Levantine bites.",
+      "culture": "Amman falafel shops fry chickpea patties fresh and tuck them into bread with salad and tahini.",
+      "cities": [
+        "Amman"
+      ]
+    },
+    "id": "falafel-amman",
+    "name": "Falafel Sandwich",
+    "local": "فلافل",
+    "city": "Amman",
+    "lat": 31.9454,
+    "lng": 35.9284,
+    "category": "Sandwich",
+    "veg": true,
+    "prep": 25,
+    "cook": 15,
+    "emoji": "🧆",
+    "desc": "Crisp herb-flecked chickpea fritters served in pita with salad and tahini sauce.",
+    "culture": "Falafel is a popular everyday street food; vendors often fry each batch as customers order.",
+    "ingredients": [
+      "Dried soaked chickpeas",
+      "Parsley",
+      "Coriander",
+      "Garlic",
+      "Cumin",
+      "Pita bread",
+      "Tahini"
+    ],
+    "steps": [
+      "Pulse soaked chickpeas with herbs, garlic, cumin and salt to a coarse mixture.",
+      "Shape into small patties and fry until crisp and cooked through.",
+      "Serve in pita with chopped salad, pickles and tahini sauce."
+    ],
+    "photoSearch": "falafel sandwich Amman Jordan street food"
+  },
+  {
+    "country": {
+      "id": "eg",
+      "name": "Egypt",
+      "local": "مصر",
+      "continent": "Africa",
+      "flag": "🇪🇬",
+      "lat": 26.8206,
+      "lng": 30.8025,
+      "zoom": 5,
+      "overview": "Cairo's food carts serve hearty bowls built around grains, legumes and sauces.",
+      "culture": "Koshari shops layer rice, lentils and pasta with tomato sauce, chickpeas and crisp onions.",
+      "cities": [
+        "Cairo"
+      ]
+    },
+    "id": "koshari",
+    "name": "Koshari",
+    "local": "كشري",
+    "city": "Cairo",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "category": "Rice",
+    "veg": true,
+    "prep": 20,
+    "cook": 40,
+    "emoji": "🍚",
+    "desc": "A filling mix of rice, lentils and pasta topped with spiced tomato sauce and crunchy onions.",
+    "culture": "A popular, affordable Egyptian meal sold from dedicated shops and street counters across Cairo.",
+    "ingredients": [
+      "Rice",
+      "Brown lentils",
+      "Small pasta",
+      "Tomato passata",
+      "Chickpeas",
+      "Onion",
+      "Cumin",
+      "Vinegar"
+    ],
+    "steps": [
+      "Cook rice, lentils and pasta separately until tender.",
+      "Simmer tomato with garlic, cumin, vinegar and chilli into a tangy sauce.",
+      "Layer rice, lentils and pasta; top with chickpeas, sauce and crisp fried onions."
+    ],
+    "photoSearch": "koshari Cairo Egypt street food"
+  },
+  {
+    "country": {
+      "id": "ma",
+      "name": "Morocco",
+      "local": "المغرب",
+      "continent": "Africa",
+      "flag": "🇲🇦",
+      "lat": 31.7917,
+      "lng": -7.0926,
+      "zoom": 5,
+      "overview": "Market squares and bakeries sell flaky breads and griddled snacks throughout the day.",
+      "culture": "Msemen is folded into thin layers and cooked on a griddle; it is eaten plain or with honey.",
+      "cities": [
+        "Marrakech"
+      ]
+    },
+    "id": "msemen",
+    "name": "Msemen",
+    "local": "مسمن",
+    "city": "Marrakech",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 45,
+    "cook": 15,
+    "emoji": "🥞",
+    "desc": "A square, flaky Moroccan griddle bread made by folding thin layers of dough.",
+    "culture": "Street vendors serve msemen warm, sometimes with honey, cheese or savoury fillings.",
+    "ingredients": [
+      "All-purpose flour",
+      "Fine semolina",
+      "Warm water",
+      "Salt",
+      "Butter",
+      "Neutral oil"
+    ],
+    "steps": [
+      "Mix flour, semolina, salt and water into a smooth, elastic dough; rest it.",
+      "Oil the work surface and stretch each ball very thin; brush with butter and fold into a square.",
+      "Cook on a hot griddle, turning until layered and golden on both sides."
+    ],
+    "photoSearch": "msemen Moroccan street food Marrakech"
+  },
+  {
+    "country": {
+      "id": "et",
+      "name": "Ethiopia",
+      "local": "ኢትዮጵያ",
+      "continent": "Africa",
+      "flag": "🇪🇹",
+      "lat": 9.145,
+      "lng": 40.4897,
+      "zoom": 5,
+      "overview": "Small bakeries and market stalls sell crisp savoury pastries and spiced snacks.",
+      "culture": "Sambusa, a triangular filled pastry, is a popular snack during gatherings and market visits.",
+      "cities": [
+        "Addis Ababa"
+      ]
+    },
+    "id": "sambusa",
+    "name": "Sambusa",
+    "local": "ሳምቡሳ",
+    "city": "Addis Ababa",
+    "lat": 8.9806,
+    "lng": 38.7578,
+    "category": "Snack",
+    "veg": true,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🥟",
+    "desc": "Crisp triangular pastry pockets filled with seasoned lentils or spiced meat.",
+    "culture": "Sambusa vendors sell these crunchy pastries as a portable snack, especially around fasting seasons.",
+    "ingredients": [
+      "Samosa pastry sheets",
+      "Cooked lentils",
+      "Onion",
+      "Green chilli",
+      "Berbere spice",
+      "Oil"
+    ],
+    "steps": [
+      "Cook onion with lentils, chilli and berbere until the filling is thick; cool it.",
+      "Fold pastry into cones, fill and seal the edges with a little flour paste.",
+      "Fry until crisp and deep golden; drain and serve warm."
+    ],
+    "photoSearch": "Ethiopian sambusa street food Addis Ababa"
+  },
+  {
+    "country": {
+      "id": "ng",
+      "name": "Nigeria",
+      "local": "Nigeria",
+      "continent": "Africa",
+      "flag": "🇳🇬",
+      "lat": 9.082,
+      "lng": 8.6753,
+      "zoom": 5,
+      "overview": "Roadside grills and evening vendors serve smoky skewers with bold spice blends.",
+      "culture": "Suya is grilled by street sellers and commonly seasoned with a nutty, chilli-rich spice mix.",
+      "cities": [
+        "Lagos"
+      ]
+    },
+    "id": "suya",
+    "name": "Suya",
+    "local": "Suya",
+    "city": "Lagos",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 25,
+    "cook": 15,
+    "emoji": "🍢",
+    "desc": "Thin beef skewers coated with a savoury peanut and chilli spice blend, grilled over fire.",
+    "culture": "Suya stands are a familiar evening sight; the spice mix and heat level vary among vendors.",
+    "ingredients": [
+      "Thin-sliced beef",
+      "Ground peanuts",
+      "Ginger",
+      "Paprika",
+      "Cayenne",
+      "Onion",
+      "Tomato"
+    ],
+    "steps": [
+      "Mix ground peanuts with ginger, paprika, cayenne and salt to make a dry spice coating.",
+      "Thread beef onto skewers and press the spice mixture over both sides.",
+      "Grill over high heat, turning until charred at the edges and cooked through; serve with onion and tomato."
+    ],
+    "photoSearch": "Nigerian suya Lagos street food"
+  },
+  {
+    "country": {
+      "id": "gh",
+      "name": "Ghana",
+      "local": "Ghana",
+      "continent": "Africa",
+      "flag": "🇬🇭",
+      "lat": 7.9465,
+      "lng": -1.0232,
+      "zoom": 5,
+      "overview": "Street sellers fry ripe plantain and serve it with warming spices and roasted peanuts.",
+      "culture": "Kelewele is a popular evening snack in Accra, made with ripe plantain and fragrant spices.",
+      "cities": [
+        "Accra"
+      ]
+    },
+    "id": "kelewele",
+    "name": "Kelewele",
+    "local": "Kelewele",
+    "city": "Accra",
+    "lat": 5.6037,
+    "lng": -0.187,
+    "category": "Snack",
+    "veg": true,
+    "prep": 15,
+    "cook": 15,
+    "emoji": "🍌",
+    "desc": "Ripe plantain cubes tossed with ginger and spice, then fried until caramelised and crisp.",
+    "culture": "Often sold by evening vendors with roasted groundnuts, kelewele balances sweet plantain with peppery heat.",
+    "ingredients": [
+      "Ripe plantains",
+      "Fresh ginger",
+      "Cayenne pepper",
+      "Onion",
+      "Salt",
+      "Oil",
+      "Roasted peanuts"
+    ],
+    "steps": [
+      "Peel plantains and cut into bite-size cubes.",
+      "Toss with grated ginger, onion, cayenne and salt; rest briefly.",
+      "Shallow-fry in batches until browned and tender; serve with roasted peanuts."
+    ],
+    "photoSearch": "kelewele Ghana street food Accra"
+  },
+  {
+    "country": {
+      "id": "ke",
+      "name": "Kenya",
+      "local": "Kenya",
+      "continent": "Africa",
+      "flag": "🇰🇪",
+      "lat": -0.0236,
+      "lng": 37.9062,
+      "zoom": 5,
+      "overview": "City kiosks and roadside grills offer filling, portable snacks and breads.",
+      "culture": "Mandazi are lightly sweet fried dough pieces sold at breakfast stalls and tea kiosks.",
+      "cities": [
+        "Nairobi"
+      ]
+    },
+    "id": "mandazi",
+    "name": "Mandazi",
+    "local": "Mandazi",
+    "city": "Nairobi",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 60,
+    "cook": 20,
+    "emoji": "🍩",
+    "desc": "Soft, lightly sweet fried dough with a hint of warm spice, often enjoyed with tea.",
+    "culture": "Mandazi are common at breakfast and as a snack, sold by small bakeries and street kiosks.",
+    "ingredients": [
+      "All-purpose flour",
+      "Coconut milk",
+      "Sugar",
+      "Instant yeast",
+      "Cardamom",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Mix flour, yeast, sugar, cardamom and coconut milk into a soft dough; let rise.",
+      "Roll out and cut into triangles or squares.",
+      "Fry in medium-hot oil, turning until puffed and golden; drain before serving."
+    ],
+    "photoSearch": "mandazi Kenya street food Nairobi"
+  },
+  {
+    "country": {
+      "id": "za",
+      "name": "South Africa",
+      "local": "South Africa",
+      "continent": "Africa",
+      "flag": "🇿🇦",
+      "lat": -30.5595,
+      "lng": 22.9375,
+      "zoom": 5,
+      "overview": "Takeaway counters and market vendors serve hearty regional street meals.",
+      "culture": "Durban's bunny chow is a hollowed loaf filled with fragrant curry, made for a satisfying hand-held meal.",
+      "cities": [
+        "Durban"
+      ]
+    },
+    "id": "bunny-chow",
+    "name": "Bunny Chow",
+    "local": "Bunny Chow",
+    "city": "Durban",
+    "lat": -29.8587,
+    "lng": 31.0218,
+    "category": "Curry",
+    "veg": false,
+    "prep": 20,
+    "cook": 45,
+    "emoji": "🍛",
+    "desc": "A hollowed quarter loaf of bread filled with rich, spiced curry.",
+    "culture": "Born in Durban, bunny chow is takeaway curry served inside a loaf; fillings can be bean, chicken or mutton.",
+    "ingredients": [
+      "Unsliced white bread loaf",
+      "Chicken or beans",
+      "Onion",
+      "Tomato",
+      "Curry powder",
+      "Ginger",
+      "Garlic",
+      "Stock"
+    ],
+    "steps": [
+      "Cook onion, ginger and garlic until fragrant; add curry powder and the chosen filling.",
+      "Add tomato and stock; simmer until the curry is tender and thick.",
+      "Hollow out a section of loaf, ladle in curry and serve with the removed bread for dipping."
+    ],
+    "photoSearch": "bunny chow Durban South Africa street food"
+  },
+  {
+    "country": {
+      "id": "it",
+      "name": "Italy",
+      "local": "Italia",
+      "continent": "Europe",
+      "flag": "🇮🇹",
+      "lat": 41.8719,
+      "lng": 12.5674,
+      "zoom": 5,
+      "overview": "Local markets and bakeries sell regional fried snacks and savoury pastries.",
+      "culture": "Palermo street vendors serve arancini, crisp rice balls with a warm savoury centre.",
+      "cities": [
+        "Palermo"
+      ]
+    },
+    "id": "arancini",
+    "name": "Arancini",
+    "local": "Arancini",
+    "city": "Palermo",
+    "lat": 38.1157,
+    "lng": 13.3615,
+    "category": "Snack",
+    "veg": false,
+    "prep": 45,
+    "cook": 25,
+    "emoji": "🍙",
+    "desc": "Golden fried rice balls with a savoury filling, often ragù, peas or cheese.",
+    "culture": "A Sicilian street-food staple, arancini are shaped, crumbed and fried for a crisp shell.",
+    "ingredients": [
+      "Cooked risotto rice",
+      "Mozzarella",
+      "Tomato ragù",
+      "Eggs",
+      "Breadcrumbs",
+      "Flour",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Cool cooked risotto until it is firm enough to shape.",
+      "Flatten a portion, add ragù and mozzarella, then close into a ball or cone.",
+      "Coat with flour, beaten egg and breadcrumbs; fry until crisp and golden."
+    ],
+    "photoSearch": "arancini Palermo Sicily street food"
+  },
+  {
+    "country": {
+      "id": "gr",
+      "name": "Greece",
+      "local": "Ελλάδα",
+      "continent": "Europe",
+      "flag": "🇬🇷",
+      "lat": 39.0742,
+      "lng": 21.8243,
+      "zoom": 5,
+      "overview": "Grill counters and bakeries make quick wraps and pastries for busy city streets.",
+      "culture": "Athens souvlaki shops grill meat on skewers and wrap it with pita, tomato and onion.",
+      "cities": [
+        "Athens"
+      ]
+    },
+    "id": "souvlaki",
+    "name": "Souvlaki",
+    "local": "Σουβλάκι",
+    "city": "Athens",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 25,
+    "cook": 15,
+    "emoji": "🥙",
+    "desc": "Grilled, seasoned meat served on skewers or tucked into pita with fresh vegetables.",
+    "culture": "A familiar Greek quick meal, souvlaki is served from small grill shops with a choice of sauces and sides.",
+    "ingredients": [
+      "Pork or chicken cubes",
+      "Olive oil",
+      "Lemon",
+      "Oregano",
+      "Pita bread",
+      "Tomato",
+      "Red onion",
+      "Tzatziki"
+    ],
+    "steps": [
+      "Marinate meat with olive oil, lemon, oregano and salt.",
+      "Thread onto skewers and grill, turning until browned and cooked through.",
+      "Serve as skewers or wrap in warm pita with tomato, onion and tzatziki."
+    ],
+    "photoSearch": "souvlaki Athens Greece street food"
+  },
+  {
+    "country": {
+      "id": "es",
+      "name": "Spain",
+      "local": "España",
+      "continent": "Europe",
+      "flag": "🇪🇸",
+      "lat": 40.4637,
+      "lng": -3.7492,
+      "zoom": 5,
+      "overview": "Cafés, churrerías and market stalls offer classic fried snacks and sweets.",
+      "culture": "Churros are fried to order at Madrid churrerías and commonly served with thick hot chocolate.",
+      "cities": [
+        "Madrid"
+      ]
+    },
+    "id": "churros",
+    "name": "Churros",
+    "local": "Churros",
+    "city": "Madrid",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🥨",
+    "desc": "Ridged strips of fried dough dusted with sugar, served plain or with chocolate.",
+    "culture": "A popular breakfast or late-night treat, freshly fried churros are often shared with hot chocolate.",
+    "ingredients": [
+      "Water",
+      "All-purpose flour",
+      "Butter",
+      "Salt",
+      "Sugar",
+      "Oil for frying",
+      "Cinnamon"
+    ],
+    "steps": [
+      "Bring water, butter and salt to a boil; stir in flour until a smooth dough forms.",
+      "Pipe ridged lengths into hot oil and fry, turning, until golden.",
+      "Drain and toss with sugar and cinnamon; serve with warm chocolate if desired."
+    ],
+    "photoSearch": "churros Madrid Spain street food"
+  },
+  {
+    "country": {
+      "id": "pt",
+      "name": "Portugal",
+      "local": "Portugal",
+      "continent": "Europe",
+      "flag": "🇵🇹",
+      "lat": 39.3999,
+      "lng": -8.2245,
+      "zoom": 6,
+      "overview": "Small cafés and market counters serve quick sandwiches and pastries.",
+      "culture": "Lisbon bifana stands serve thin pork sandwiches with mustard or piri-piri sauce.",
+      "cities": [
+        "Lisbon"
+      ]
+    },
+    "id": "bifana",
+    "name": "Bifana",
+    "local": "Bifana",
+    "city": "Lisbon",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 15,
+    "cook": 25,
+    "emoji": "🥪",
+    "desc": "Thin slices of garlicky pork tucked into a crusty roll with a little cooking sauce.",
+    "culture": "A classic quick bite in Lisbon cafés and snack bars, often paired with mustard or chilli sauce.",
+    "ingredients": [
+      "Thin pork slices",
+      "Crusty bread rolls",
+      "Garlic",
+      "White wine",
+      "Paprika",
+      "Bay leaf",
+      "Olive oil"
+    ],
+    "steps": [
+      "Simmer pork briefly with garlic, wine, paprika, bay and seasoning.",
+      "Sear the slices in a hot pan until cooked and lightly browned.",
+      "Fill warm rolls with pork and a spoonful of pan juices; add mustard to taste."
+    ],
+    "photoSearch": "bifana Lisbon Portugal sandwich"
+  },
+  {
+    "country": {
+      "id": "gb",
+      "name": "United Kingdom",
+      "local": "United Kingdom",
+      "continent": "Europe",
+      "flag": "🇬🇧",
+      "lat": 55.3781,
+      "lng": -3.436,
+      "zoom": 5,
+      "overview": "Chippies and market stalls serve hot, filling classics for eating on the go.",
+      "culture": "Fish and chips shops fry battered fish and potatoes, traditionally wrapped for takeaway.",
+      "cities": [
+        "London"
+      ]
+    },
+    "id": "fish-chips",
+    "name": "Fish and Chips",
+    "local": "Fish and Chips",
+    "city": "London",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "category": "Fried",
+    "veg": false,
+    "prep": 20,
+    "cook": 25,
+    "emoji": "🐟",
+    "desc": "Battered fish with crisp chips, often finished with salt, vinegar or mushy peas.",
+    "culture": "A longstanding takeaway favourite, served from chippies and market counters across the UK.",
+    "ingredients": [
+      "White fish fillets",
+      "Potatoes",
+      "All-purpose flour",
+      "Sparkling water",
+      "Baking powder",
+      "Oil",
+      "Vinegar"
+    ],
+    "steps": [
+      "Cut potatoes into chips, rinse and dry them well.",
+      "Mix flour, baking powder and sparkling water into a light batter.",
+      "Fry chips until golden; dip fish in batter and fry until crisp and cooked through. Serve with vinegar."
+    ],
+    "photoSearch": "fish and chips London street food"
+  },
+  {
+    "country": {
+      "id": "nl",
+      "name": "Netherlands",
+      "local": "Nederland",
+      "continent": "Europe",
+      "flag": "🇳🇱",
+      "lat": 52.1326,
+      "lng": 5.2913,
+      "zoom": 7,
+      "overview": "Canal-side markets and street stalls offer warm waffles and fried snacks.",
+      "culture": "Amsterdam street vendors press stroopwafels fresh and serve them warm with caramel between thin wafers.",
+      "cities": [
+        "Amsterdam"
+      ]
+    },
+    "id": "stroopwafel",
+    "name": "Stroopwafel",
+    "local": "Stroopwafel",
+    "city": "Amsterdam",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 40,
+    "cook": 15,
+    "emoji": "🧇",
+    "desc": "Two thin waffle cookies sandwiching a soft, buttery caramel syrup.",
+    "culture": "Market stalls often make stroopwafels to order; a warm one can soften over a cup of tea or coffee.",
+    "ingredients": [
+      "All-purpose flour",
+      "Butter",
+      "Yeast",
+      "Milk",
+      "Brown sugar",
+      "Golden syrup",
+      "Cinnamon"
+    ],
+    "steps": [
+      "Mix flour, yeast, milk, butter and sugar into a soft dough; let it rest.",
+      "Simmer brown sugar, syrup, butter and cinnamon into a thick caramel.",
+      "Cook small dough balls in a waffle iron, split each warm waffle and spread caramel inside."
+    ],
+    "photoSearch": "stroopwafel Amsterdam Netherlands market"
+  },
+  {
+    "country": {
+      "id": "pl",
+      "name": "Poland",
+      "local": "Polska",
+      "continent": "Europe",
+      "flag": "🇵🇱",
+      "lat": 51.9194,
+      "lng": 19.1451,
+      "zoom": 6,
+      "overview": "Market squares and late-night food kiosks serve warm, hearty snacks.",
+      "culture": "Kraków zapiekanka is an open-faced baguette topped with mushrooms and cheese, baked until bubbling.",
+      "cities": [
+        "Kraków"
+      ]
+    },
+    "id": "zapiekanka",
+    "name": "Zapiekanka",
+    "local": "Zapiekanka",
+    "city": "Kraków",
+    "lat": 50.0647,
+    "lng": 19.945,
+    "category": "Sandwich",
+    "veg": true,
+    "prep": 15,
+    "cook": 12,
+    "emoji": "🥖",
+    "desc": "A toasted open-faced baguette with mushrooms, melted cheese and a drizzle of sauce.",
+    "culture": "A popular Polish street snack, especially associated with Kraków's market and nightlife areas.",
+    "ingredients": [
+      "Baguette",
+      "Mushrooms",
+      "Grated cheese",
+      "Butter",
+      "Onion",
+      "Ketchup",
+      "Chives"
+    ],
+    "steps": [
+      "Cook chopped mushrooms and onion in butter until their moisture evaporates.",
+      "Split baguette, add the mushroom mixture and cover with grated cheese.",
+      "Bake until the cheese bubbles and the bread is crisp; finish with ketchup and chives."
+    ],
+    "photoSearch": "zapiekanka Krakow Poland street food"
+  },
+  {
+    "country": {
+      "id": "us",
+      "name": "United States",
+      "local": "United States",
+      "continent": "North America",
+      "flag": "🇺🇸",
+      "lat": 37.0902,
+      "lng": -95.7129,
+      "zoom": 4,
+      "overview": "Food carts and neighbourhood stands reflect the many regional tastes of the country.",
+      "culture": "New York hot dog carts serve a quick grilled or steamed sausage with a range of classic toppings.",
+      "cities": [
+        "New York City"
+      ]
+    },
+    "id": "ny-hotdog",
+    "name": "New York Hot Dog",
+    "local": "Hot dog",
+    "city": "New York City",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 10,
+    "cook": 10,
+    "emoji": "🌭",
+    "desc": "A sausage in a soft roll with mustard, onion relish or sauerkraut.",
+    "culture": "Hot dog carts are a familiar New York street fixture; toppings vary by neighbourhood and vendor.",
+    "ingredients": [
+      "Hot dog sausages",
+      "Soft buns",
+      "Yellow mustard",
+      "Onion",
+      "Sauerkraut",
+      "Relish"
+    ],
+    "steps": [
+      "Grill or steam sausages until hot throughout.",
+      "Warm the buns briefly so they are soft.",
+      "Place each sausage in a bun and finish with mustard and chosen toppings."
+    ],
+    "photoSearch": "New York hot dog cart street food"
+  },
+  {
+    "country": {
+      "id": "ca",
+      "name": "Canada",
+      "local": "Canada",
+      "continent": "North America",
+      "flag": "🇨🇦",
+      "lat": 56.1304,
+      "lng": -106.3468,
+      "zoom": 3,
+      "overview": "Snack counters and food trucks adapt comfort food to local tastes.",
+      "culture": "Montreal poutine combines fries, cheese curds and hot gravy in a filling late-night meal.",
+      "cities": [
+        "Montreal"
+      ]
+    },
+    "id": "poutine",
+    "name": "Poutine",
+    "local": "Poutine",
+    "city": "Montreal",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Snack",
+    "veg": false,
+    "prep": 20,
+    "cook": 25,
+    "emoji": "🍟",
+    "desc": "Crisp fries topped with fresh cheese curds and hot savoury gravy.",
+    "culture": "A Quebec comfort-food classic, found at casse-croûte counters and food trucks.",
+    "ingredients": [
+      "Potatoes",
+      "Cheese curds",
+      "Beef or vegetable gravy",
+      "Oil",
+      "Salt"
+    ],
+    "steps": [
+      "Cut potatoes into fries, rinse and dry thoroughly.",
+      "Fry or bake until crisp and season lightly.",
+      "Top hot fries with cheese curds and pour over hot gravy just before serving."
+    ],
+    "photoSearch": "poutine Montreal Quebec street food"
+  },
+  {
+    "country": {
+      "id": "ar",
+      "name": "Argentina",
+      "local": "Argentina",
+      "continent": "South America",
+      "flag": "🇦🇷",
+      "lat": -38.4161,
+      "lng": -63.6167,
+      "zoom": 4,
+      "overview": "Bakeries and street counters sell baked and fried hand pies with regional fillings.",
+      "culture": "Buenos Aires empanada shops offer baked or fried pastries filled with seasoned meat or vegetables.",
+      "cities": [
+        "Buenos Aires"
+      ]
+    },
+    "id": "empanada",
+    "name": "Empanada",
+    "local": "Empanada",
+    "city": "Buenos Aires",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "category": "Snack",
+    "veg": false,
+    "prep": 35,
+    "cook": 25,
+    "emoji": "🥟",
+    "desc": "A half-moon pastry filled with seasoned beef, onion, olives or other regional ingredients.",
+    "culture": "Empanadas are sold in bakeries and kiosks across Argentina; filling and folding style vary by province.",
+    "ingredients": [
+      "Empanada dough discs",
+      "Ground beef",
+      "Onion",
+      "Cumin",
+      "Paprika",
+      "Olives",
+      "Egg"
+    ],
+    "steps": [
+      "Cook beef and onion with cumin and paprika; cool, then mix in chopped olives and egg.",
+      "Place filling on dough rounds, moisten edges and fold into half-moons.",
+      "Crimp edges and bake until golden, or fry until crisp."
+    ],
+    "photoSearch": "Argentine empanada Buenos Aires street food"
+  },
+  {
+    "country": {
+      "id": "co",
+      "name": "Colombia",
+      "local": "Colombia",
+      "continent": "South America",
+      "flag": "🇨🇴",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "zoom": 5,
+      "overview": "Street grills and small vendors serve corn cakes with simple savoury toppings.",
+      "culture": "Arepas are cooked on griddles throughout Colombia and enjoyed plain, filled or topped with cheese.",
+      "cities": [
+        "Medellín"
+      ]
+    },
+    "id": "arepa",
+    "name": "Arepa de Queso",
+    "local": "Arepa de queso",
+    "city": "Medellín",
+    "lat": 6.2442,
+    "lng": -75.5812,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 15,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "A golden corn cake split or filled with soft cheese, crisp outside and tender within.",
+    "culture": "Arepas are an everyday food across Colombia; recipes and toppings vary widely by region.",
+    "ingredients": [
+      "Pre-cooked white cornmeal",
+      "Warm water",
+      "Salt",
+      "Butter",
+      "Mozzarella or queso fresco"
+    ],
+    "steps": [
+      "Mix cornmeal, warm water, salt and butter into a soft dough; rest briefly.",
+      "Shape into thick discs and cook on a lightly greased griddle until golden on both sides.",
+      "Split, fill with cheese and return to the pan until the cheese softens."
+    ],
+    "photoSearch": "arepa de queso Medellin Colombia street food"
+  },
+  {
+    "country": {
+      "id": "pe",
+      "name": "Peru",
+      "local": "Perú",
+      "continent": "South America",
+      "flag": "🇵🇪",
+      "lat": -9.19,
+      "lng": -75.0152,
+      "zoom": 5,
+      "overview": "Market grills and roadside stands prepare skewers with bold marinades and sauces.",
+      "culture": "Lima anticucho vendors grill marinated beef-heart skewers and serve them with potatoes and chilli sauce.",
+      "cities": [
+        "Lima"
+      ]
+    },
+    "id": "anticuchos",
+    "name": "Anticuchos",
+    "local": "Anticuchos",
+    "city": "Lima",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 35,
+    "cook": 15,
+    "emoji": "🍢",
+    "desc": "Grilled skewers marinated with garlic, vinegar and ají spices, commonly served with potato.",
+    "culture": "A well-known Peruvian street grill, especially busy in Lima evenings and at local celebrations.",
+    "ingredients": [
+      "Beef heart or beef cubes",
+      "Red wine vinegar",
+      "Garlic",
+      "Aji panca paste",
+      "Cumin",
+      "Potatoes",
+      "Chilli sauce"
+    ],
+    "steps": [
+      "Whisk vinegar, garlic, aji paste, cumin and salt; marinate the meat.",
+      "Thread pieces onto skewers and grill, turning and basting until cooked.",
+      "Serve with boiled or grilled potatoes and chilli sauce."
+    ],
+    "photoSearch": "anticuchos Lima Peru street food"
+  },
+  {
+    "country": {
+      "id": "ph",
+      "name": "Philippines",
+      "local": "Pilipinas",
+      "continent": "Asia",
+      "flag": "🇵🇭",
+      "lat": 12.8797,
+      "lng": 121.774,
+      "zoom": 5,
+      "overview": "Evening food stalls fry colourful skewers and snacks for market crowds.",
+      "culture": "Manila kwek-kwek stalls coat quail eggs in orange batter and serve them with vinegar-based dips.",
+      "cities": [
+        "Manila"
+      ]
+    },
+    "id": "kwek-kwek",
+    "name": "Kwek-Kwek",
+    "local": "Kwek-kwek",
+    "city": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "category": "Snack",
+    "veg": false,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🥚",
+    "desc": "Hard-boiled quail eggs dipped in orange batter, fried crisp and served with spiced vinegar.",
+    "culture": "A familiar Filipino street snack sold from pushcarts, often alongside fish balls and other skewers.",
+    "ingredients": [
+      "Quail eggs",
+      "All-purpose flour",
+      "Cornstarch",
+      "Water",
+      "Annatto powder",
+      "Vinegar",
+      "Chilli"
+    ],
+    "steps": [
+      "Boil and peel the quail eggs; pat dry.",
+      "Whisk flour, cornstarch, annatto, water and seasoning into a thick batter.",
+      "Dip eggs and fry until the coating is crisp; serve with chilli vinegar."
+    ],
+    "photoSearch": "kwek kwek Manila Philippines street food"
+  },
+  {
+    "country": {
+      "id": "my",
+      "name": "Malaysia",
+      "local": "Malaysia",
+      "continent": "Asia",
+      "flag": "🇲🇾",
+      "lat": 4.2105,
+      "lng": 101.9758,
+      "zoom": 5,
+      "overview": "Mamak eateries and street stalls prepare breads and curries around the clock.",
+      "culture": "Roti canai cooks stretch and fold dough before frying it on a hot griddle; it is served with dhal or curry.",
+      "cities": [
+        "Kuala Lumpur"
+      ]
+    },
+    "id": "roti-canai",
+    "name": "Roti Canai",
+    "local": "Roti canai",
+    "city": "Kuala Lumpur",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 90,
+    "cook": 15,
+    "emoji": "🫓",
+    "desc": "A flaky, layered griddle bread served with dhal or curry for dipping.",
+    "culture": "A popular Malaysian mamak-stall staple, roti canai is flipped and folded on a hot flat griddle.",
+    "ingredients": [
+      "All-purpose flour",
+      "Water",
+      "Condensed milk",
+      "Salt",
+      "Ghee or oil",
+      "Dhal curry"
+    ],
+    "steps": [
+      "Knead flour, water, milk, salt and a little oil into a smooth elastic dough; rest well.",
+      "Stretch a dough ball very thin, brush with ghee and fold into a layered square.",
+      "Griddle with a little oil until crisp and golden; serve with dhal."
+    ],
+    "photoSearch": "roti canai Kuala Lumpur Malaysia street food"
+  },
+  {
+    "country": {
+      "id": "tw",
+      "name": "Taiwan",
+      "local": "臺灣",
+      "continent": "Asia",
+      "flag": "🇹🇼",
+      "lat": 23.6978,
+      "lng": 120.9605,
+      "zoom": 6,
+      "overview": "Night markets bring together griddled seafood, noodles and sweet snacks.",
+      "culture": "Taipei night-market oyster omelettes combine eggs, greens and oysters with a light starch batter.",
+      "cities": [
+        "Taipei"
+      ]
+    },
+    "id": "oyster-omelette",
+    "name": "Oyster Omelette",
+    "local": "蚵仔煎",
+    "city": "Taipei",
+    "lat": 25.033,
+    "lng": 121.5654,
+    "category": "Seafood",
+    "veg": false,
+    "prep": 15,
+    "cook": 10,
+    "emoji": "🍳",
+    "desc": "A soft egg pancake with oysters, greens and a slightly chewy starch batter.",
+    "culture": "A classic Taiwanese night-market dish, typically finished with a sweet-savory sauce.",
+    "ingredients": [
+      "Small oysters",
+      "Eggs",
+      "Sweet potato starch",
+      "Water",
+      "Bok choy",
+      "Garlic",
+      "Sweet chilli sauce"
+    ],
+    "steps": [
+      "Mix starch with water and season lightly; rinse and drain the oysters.",
+      "Pour batter onto a hot oiled pan, add oysters and greens, then crack eggs over the top.",
+      "Cook until the base sets and edges turn crisp; flip or fold and serve with sauce."
+    ],
+    "photoSearch": "Taiwanese oyster omelette Taipei night market"
+  },
+  {
+    "country": {
+      "id": "au",
+      "name": "Australia",
+      "local": "Australia",
+      "continent": "Oceania",
+      "flag": "🇦🇺",
+      "lat": -25.2744,
+      "lng": 133.7751,
+      "zoom": 4,
+      "overview": "Bakeries, sports grounds and food trucks serve portable savoury pies.",
+      "culture": "Meat pies are a familiar Australian takeaway snack, sold hot from bakeries and event kiosks.",
+      "cities": [
+        "Sydney"
+      ]
+    },
+    "id": "meat-pie",
+    "name": "Meat Pie",
+    "local": "Meat pie",
+    "city": "Sydney",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "category": "Pastry",
+    "veg": false,
+    "prep": 35,
+    "cook": 35,
+    "emoji": "🥧",
+    "desc": "A hand-sized flaky pastry filled with rich minced beef gravy.",
+    "culture": "A portable staple at bakeries and sports grounds, often topped with tomato sauce.",
+    "ingredients": [
+      "Puff pastry",
+      "Ground beef",
+      "Onion",
+      "Beef stock",
+      "Flour",
+      "Tomato paste",
+      "Egg"
+    ],
+    "steps": [
+      "Brown beef and onion; stir in flour, stock and tomato paste and simmer until thick, then cool.",
+      "Line pie tins with pastry, add filling and cover with pastry lids; seal edges.",
+      "Brush with beaten egg and bake until puffed and deep golden."
+    ],
+    "photoSearch": "Australian meat pie Sydney bakery street food"
+  },
+  {
+    "country": {
+      "id": "cl",
+      "name": "Chile",
+      "local": "Chile",
+      "continent": "South America",
+      "flag": "🇨🇱",
+      "lat": -35.6751,
+      "lng": -71.543,
+      "zoom": 5,
+      "overview": "Street vendors fry and fill simple dough snacks, especially on cool days.",
+      "culture": "Sopaipillas are fried pumpkin dough rounds, sold plain or topped with pebre or chancaca sauce.",
+      "cities": [
+        "Santiago"
+      ]
+    },
+    "id": "sopaipillas",
+    "name": "Sopaipillas",
+    "local": "Sopaipillas",
+    "city": "Santiago",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "category": "Snack",
+    "veg": true,
+    "prep": 30,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "Crisp-edged fried pumpkin dough rounds served savoury or with a sweet syrup.",
+    "culture": "A common Chilean street snack, sopaipillas are especially popular in rainy weather.",
+    "ingredients": [
+      "Pumpkin purée",
+      "All-purpose flour",
+      "Butter",
+      "Salt",
+      "Oil for frying",
+      "Pebre or chancaca syrup"
+    ],
+    "steps": [
+      "Mix pumpkin purée, flour, melted butter and salt into a soft dough.",
+      "Roll out and cut rounds; prick each with a fork.",
+      "Fry until golden and drain; serve with pebre or sweet chancaca."
+    ],
+    "photoSearch": "sopaipillas Santiago Chile street food"
+  },
+  {
+    "country": {
+      "id": "nz",
+      "name": "New Zealand",
+      "local": "New Zealand",
+      "continent": "Oceania",
+      "flag": "🇳🇿",
+      "lat": -40.9006,
+      "lng": 174.886,
+      "zoom": 5,
+      "overview": "Markets and community stalls serve fried breads alongside savoury and sweet toppings.",
+      "culture": "Fried bread is served at community gatherings and markets, often with honey or savoury toppings.",
+      "cities": [
+        "Auckland"
+      ]
+    },
+    "id": "fried-bread",
+    "name": "Fried Bread",
+    "local": "Parāoa parai",
+    "city": "Auckland",
+    "lat": -36.8509,
+    "lng": 174.7645,
+    "category": "Bread",
+    "veg": true,
+    "prep": 60,
+    "cook": 15,
+    "emoji": "🍞",
+    "desc": "Soft yeasted dough fried until puffed and golden, served warm with a topping.",
+    "culture": "A much-loved community food in Aotearoa, often shared at gatherings and market stalls.",
+    "ingredients": [
+      "All-purpose flour",
+      "Warm water",
+      "Instant yeast",
+      "Sugar",
+      "Salt",
+      "Oil for frying",
+      "Honey or savoury topping"
+    ],
+    "steps": [
+      "Mix flour, yeast, sugar, salt and warm water into a soft dough; let it rise.",
+      "Divide into small rounds and flatten gently.",
+      "Fry in shallow oil, turning until puffed and golden; serve warm with a topping."
+    ],
+    "photoSearch": "New Zealand Maori fried bread street food"
+  },
+  {
+    "country": {
+      "id": "ie",
+      "name": "Ireland",
+      "local": "Éire",
+      "continent": "Europe",
+      "flag": "🇮🇪",
+      "lat": 53.1424,
+      "lng": -7.6921,
+      "zoom": 6,
+      "overview": "Market stalls and takeaway counters serve warm breads and hearty quick meals.",
+      "culture": "Spice bags are a modern takeaway favourite in Dublin, combining chips, fried chicken and seasoning.",
+      "cities": [
+        "Dublin"
+      ]
+    },
+    "id": "spice-bag",
+    "name": "Spice Bag",
+    "local": "Spice bag",
+    "city": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "category": "Fried",
+    "veg": false,
+    "prep": 20,
+    "cook": 25,
+    "emoji": "🍟",
+    "desc": "A takeaway mix of crispy chips, fried chicken, peppers and a punchy spice blend.",
+    "culture": "A popular modern Irish-Chinese takeaway order, usually served in a paper bag with dipping sauce.",
+    "ingredients": [
+      "Potatoes",
+      "Chicken pieces",
+      "Red pepper",
+      "Onion",
+      "Five-spice powder",
+      "Chilli flakes",
+      "Oil"
+    ],
+    "steps": [
+      "Cut potatoes and fry or bake until crisp; season while hot.",
+      "Cook battered or seasoned chicken until golden and cooked through.",
+      "Quick-fry sliced pepper and onion with five-spice and chilli; toss with chicken and chips."
+    ],
+    "photoSearch": "Dublin Irish spice bag takeaway food"
+  },
+  {
+    "country": {
+      "id": "se",
+      "name": "Sweden",
+      "local": "Sverige",
+      "continent": "Europe",
+      "flag": "🇸🇪",
+      "lat": 60.1282,
+      "lng": 18.6435,
+      "zoom": 4,
+      "overview": "Street kiosks and food trucks sell quick grilled meals and sweet baked treats.",
+      "culture": "Stockholm tunnbrödsrulle wraps sausage with mashed potato and toppings in thin flatbread.",
+      "cities": [
+        "Stockholm"
+      ]
+    },
+    "id": "tunnbrodsrulle",
+    "name": "Tunnbrödsrulle",
+    "local": "Tunnbrödsrulle",
+    "city": "Stockholm",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "category": "Wrap",
+    "veg": false,
+    "prep": 15,
+    "cook": 10,
+    "emoji": "🌭",
+    "desc": "A grilled sausage wrapped in thin flatbread with mashed potato and classic toppings.",
+    "culture": "This Swedish kiosk meal is a filling late-night street-food classic.",
+    "ingredients": [
+      "Thin flatbread",
+      "Grilled sausage",
+      "Mashed potato",
+      "Rostad onion",
+      "Mustard",
+      "Ketchup"
+    ],
+    "steps": [
+      "Grill the sausage until browned and hot.",
+      "Spread warm mashed potato down the middle of flatbread.",
+      "Add sausage and toppings, roll snugly and serve immediately."
+    ],
+    "photoSearch": "tunnbrödsrulle Stockholm street food"
+  },
+  {
+    "country": {
+      "id": "be",
+      "name": "Belgium",
+      "local": "België",
+      "continent": "Europe",
+      "flag": "🇧🇪",
+      "lat": 50.5039,
+      "lng": 4.4699,
+      "zoom": 7,
+      "overview": "Friteries and market stalls are known for hot fries and sweet waffles.",
+      "culture": "Brussels waffle stands serve crisp waffles with a range of simple or elaborate toppings.",
+      "cities": [
+        "Brussels"
+      ]
+    },
+    "id": "belgian-waffle",
+    "name": "Belgian Waffle",
+    "local": "Gaufre",
+    "city": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 35,
+    "cook": 15,
+    "emoji": "🧇",
+    "desc": "A thick, golden waffle with a crisp exterior and airy centre, served warm.",
+    "culture": "Waffles are a familiar Belgian street treat; toppings range from powdered sugar to fruit and chocolate.",
+    "ingredients": [
+      "Flour",
+      "Milk",
+      "Eggs",
+      "Butter",
+      "Sugar",
+      "Baking powder",
+      "Vanilla"
+    ],
+    "steps": [
+      "Whisk dry ingredients; separately mix milk, eggs, melted butter and vanilla.",
+      "Combine to make a smooth batter and rest for 10 minutes.",
+      "Cook in a hot waffle iron until crisp and golden; add desired toppings."
+    ],
+    "photoSearch": "Belgian waffle Brussels street food"
+  },
+  {
+    "country": {
+      "id": "cz",
+      "name": "Czechia",
+      "local": "Česko",
+      "continent": "Europe",
+      "flag": "🇨🇿",
+      "lat": 49.8175,
+      "lng": 15.473,
+      "zoom": 6,
+      "overview": "Old-town stalls roast sausages and pastries for people exploring the city.",
+      "culture": "Prague klobása stands grill sausages and serve them in bread with mustard.",
+      "cities": [
+        "Prague"
+      ]
+    },
+    "id": "klobasa",
+    "name": "Klobása",
+    "local": "Klobása",
+    "city": "Prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 5,
+    "cook": 15,
+    "emoji": "🌭",
+    "desc": "A smoky grilled sausage served in a roll with mustard or horseradish.",
+    "culture": "Outdoor markets and festival stalls across Prague grill sausages to order.",
+    "ingredients": [
+      "Czech-style smoked sausage",
+      "Bread roll",
+      "Mustard",
+      "Horseradish",
+      "Pickles"
+    ],
+    "steps": [
+      "Grill or pan-sear the sausage, turning until browned and hot through.",
+      "Warm the bread roll and prepare mustard or horseradish.",
+      "Serve sausage in or beside the roll with condiments and pickles."
+    ],
+    "photoSearch": "Czech klobasa Prague street market sausage"
+  },
+  {
+    "country": {
+      "id": "hu",
+      "name": "Hungary",
+      "local": "Magyarország",
+      "continent": "Europe",
+      "flag": "🇭🇺",
+      "lat": 47.1625,
+      "lng": 19.5033,
+      "zoom": 6,
+      "overview": "Market halls and fair stalls serve fried dough with savoury and sweet toppings.",
+      "culture": "Budapest lángos is fried flatbread, traditionally topped with garlic, sour cream and cheese.",
+      "cities": [
+        "Budapest"
+      ]
+    },
+    "id": "langos",
+    "name": "Lángos",
+    "local": "Lángos",
+    "city": "Budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 75,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "Puffy fried dough topped with garlic, sour cream and grated cheese.",
+    "culture": "A classic Hungarian market and festival snack, best eaten freshly fried.",
+    "ingredients": [
+      "Flour",
+      "Warm water",
+      "Instant yeast",
+      "Potato",
+      "Salt",
+      "Sour cream",
+      "Grated cheese",
+      "Garlic"
+    ],
+    "steps": [
+      "Mix flour, yeast, mashed potato, salt and warm water into a dough; let rise.",
+      "Divide and stretch into flat rounds.",
+      "Fry until puffed and golden; rub with garlic and add sour cream and cheese."
+    ],
+    "photoSearch": "langos Budapest Hungary street food"
+  },
+  {
+    "country": {
+      "id": "ro",
+      "name": "Romania",
+      "local": "România",
+      "continent": "Europe",
+      "flag": "🇷🇴",
+      "lat": 45.9432,
+      "lng": 24.9668,
+      "zoom": 6,
+      "overview": "Market counters and bakeries sell warm stuffed pastries and fried snacks.",
+      "culture": "Bucharest covrigi sellers offer sesame- or poppy-topped pretzel breads as a quick bite.",
+      "cities": [
+        "Bucharest"
+      ]
+    },
+    "id": "covrigi",
+    "name": "Covrigi",
+    "local": "Covrigi",
+    "city": "Bucharest",
+    "lat": 44.4268,
+    "lng": 26.1025,
+    "category": "Bread",
+    "veg": true,
+    "prep": 60,
+    "cook": 20,
+    "emoji": "🥨",
+    "desc": "A chewy pretzel-shaped bread ring topped with sesame, poppy seeds or salt.",
+    "culture": "Covrigi bakeries are common in Romanian cities and serve the bread warm for takeaway.",
+    "ingredients": [
+      "Bread flour",
+      "Warm water",
+      "Instant yeast",
+      "Sugar",
+      "Salt",
+      "Baking soda",
+      "Sesame seeds"
+    ],
+    "steps": [
+      "Knead flour, yeast, sugar, salt and water into a smooth dough; let rise.",
+      "Shape into ropes and form rings; briefly dip in baking-soda water.",
+      "Sprinkle with sesame and bake until deeply golden."
+    ],
+    "photoSearch": "covrigi Bucharest Romania street food pretzel"
+  },
+  {
+    "country": {
+      "id": "mx",
+      "name": "Mexico",
+      "local": "México",
+      "continent": "North America",
+      "flag": "🇲🇽",
+      "lat": 23.63,
+      "lng": -102.55,
+      "zoom": 5,
+      "overview": "Markets and street corners offer many regional antojitos beyond tacos.",
+      "culture": "Mexico City esquites vendors serve warm corn kernels in cups with lime, chilli and cheese.",
+      "cities": [
+        "Mexico City"
+      ]
+    },
+    "id": "esquites",
+    "name": "Esquites",
+    "local": "Esquites",
+    "city": "Mexico City",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "category": "Snack",
+    "veg": true,
+    "prep": 10,
+    "cook": 20,
+    "emoji": "🌽",
+    "desc": "Warm corn kernels served in a cup with lime, chilli, mayonnaise and crumbly cheese.",
+    "culture": "An easy-to-carry version of elote, sold from carts and market stalls in the evening.",
+    "ingredients": [
+      "Corn kernels",
+      "Mayonnaise",
+      "Lime",
+      "Cotija or feta cheese",
+      "Chilli powder",
+      "Epazote or coriander",
+      "Salt"
+    ],
+    "steps": [
+      "Simmer corn with salt and epazote until tender; drain lightly.",
+      "Spoon hot corn into cups and add mayonnaise, lime and chilli.",
+      "Finish with crumbled cheese and coriander; serve warm."
+    ],
+    "photoSearch": "esquites Mexico City street food corn cup"
+  },
+  {
+    "country": {
+      "id": "kh",
+      "name": "Cambodia",
+      "local": "កម្ពុជា",
+      "continent": "Asia",
+      "flag": "🇰🇭",
+      "lat": 12.5657,
+      "lng": 104.991,
+      "zoom": 6,
+      "overview": "Morning markets and roadside grills serve rice, noodles and skewers.",
+      "culture": "Phnom Penh bai sach chrouk vendors serve sliced grilled pork over rice with pickles.",
+      "cities": [
+        "Phnom Penh"
+      ]
+    },
+    "id": "bai-sach-chrouk",
+    "name": "Bai Sach Chrouk",
+    "local": "បាយសាច់ជ្រូក",
+    "city": "Phnom Penh",
+    "lat": 11.5564,
+    "lng": 104.9282,
+    "category": "Rice",
+    "veg": false,
+    "prep": 25,
+    "cook": 20,
+    "emoji": "🍚",
+    "desc": "Thin grilled pork served over rice with cucumber, pickles and a light broth.",
+    "culture": "A popular Cambodian breakfast-stall plate, often prepared early in the morning.",
+    "ingredients": [
+      "Pork shoulder",
+      "Cooked rice",
+      "Garlic",
+      "Coconut milk",
+      "Soy sauce",
+      "Cucumber",
+      "Pickled vegetables"
+    ],
+    "steps": [
+      "Marinate thin pork with garlic, coconut milk, soy and a little sugar.",
+      "Grill until caramelised and cooked through; slice thinly.",
+      "Serve over rice with cucumber, pickles and a small bowl of broth."
+    ],
+    "photoSearch": "bai sach chrouk Phnom Penh Cambodia street food"
+  },
+  {
+    "country": {
+      "id": "mm",
+      "name": "Myanmar",
+      "local": "မြန်မာ",
+      "continent": "Asia",
+      "flag": "🇲🇲",
+      "lat": 21.9162,
+      "lng": 95.956,
+      "zoom": 5,
+      "overview": "Tea shops and morning carts serve noodle soups with crisp toppings.",
+      "culture": "Yangon mohinga vendors serve rice noodles in a fragrant fish broth, often at breakfast.",
+      "cities": [
+        "Yangon"
+      ]
+    },
+    "id": "mohinga",
+    "name": "Mohinga",
+    "local": "မုန့်ဟင်းခါး",
+    "city": "Yangon",
+    "lat": 16.8409,
+    "lng": 96.1735,
+    "category": "Noodles",
+    "veg": false,
+    "prep": 25,
+    "cook": 40,
+    "emoji": "🍜",
+    "desc": "Rice noodles in a savoury fish broth thickened with toasted flour and aromatics.",
+    "culture": "Often described as a national breakfast dish, mohinga is sold from carts and tea shops.",
+    "ingredients": [
+      "Rice noodles",
+      "White fish",
+      "Lemongrass",
+      "Onion",
+      "Garlic",
+      "Fish sauce",
+      "Toasted chickpea flour",
+      "Lime"
+    ],
+    "steps": [
+      "Simmer fish with lemongrass and aromatics; flake the cooked fish and reserve broth.",
+      "Cook onion, garlic and spices, return broth and thicken lightly with toasted flour.",
+      "Serve the hot broth over rice noodles with lime and optional crispy fritters."
+    ],
+    "photoSearch": "mohinga Yangon Myanmar street food"
+  },
+  {
+    "country": {
+      "id": "la",
+      "name": "Laos",
+      "local": "ລາວ",
+      "continent": "Asia",
+      "flag": "🇱🇦",
+      "lat": 19.8563,
+      "lng": 102.4955,
+      "zoom": 5,
+      "overview": "Night markets grill skewers and serve sticky rice with bright herbs and dips.",
+      "culture": "Luang Prabang night-market stalls grill marinated meats and serve them with sticky rice.",
+      "cities": [
+        "Luang Prabang"
+      ]
+    },
+    "id": "ping-gai",
+    "name": "Ping Gai",
+    "local": "ປີ້ງໄກ່",
+    "city": "Luang Prabang",
+    "lat": 19.8833,
+    "lng": 102.1333,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 30,
+    "cook": 25,
+    "emoji": "🍗",
+    "desc": "Lao-style grilled chicken marinated with garlic, herbs, fish sauce and pepper.",
+    "culture": "Grilled chicken stalls are common at Lao markets, served with sticky rice and dipping sauce.",
+    "ingredients": [
+      "Chicken pieces",
+      "Garlic",
+      "Lemongrass",
+      "Fish sauce",
+      "Black pepper",
+      "Coriander",
+      "Sticky rice"
+    ],
+    "steps": [
+      "Pound garlic, lemongrass, pepper, coriander and fish sauce into a marinade.",
+      "Coat chicken and marinate for at least 30 minutes.",
+      "Grill slowly, turning until browned and cooked through; serve with sticky rice."
+    ],
+    "photoSearch": "ping gai Lao grilled chicken street food Luang Prabang"
+  },
+  {
+    "country": {
+      "id": "uz",
+      "name": "Uzbekistan",
+      "local": "Oʻzbekiston",
+      "continent": "Asia",
+      "flag": "🇺🇿",
+      "lat": 41.3775,
+      "lng": 64.5853,
+      "zoom": 5,
+      "overview": "Bazaars and bakeries sell hot breads and hand-held pastries throughout the day.",
+      "culture": "Samsa bakeries bake layered pastries in hot ovens, with meat or vegetable fillings.",
+      "cities": [
+        "Tashkent"
+      ]
+    },
+    "id": "samsa",
+    "name": "Samsa",
+    "local": "Somsa",
+    "city": "Tashkent",
+    "lat": 41.2995,
+    "lng": 69.2401,
+    "category": "Pastry",
+    "veg": false,
+    "prep": 35,
+    "cook": 30,
+    "emoji": "🥟",
+    "desc": "A flaky pastry parcel filled with spiced meat and onion, baked until golden.",
+    "culture": "Samsa is sold hot in Uzbek bazaars and bakeries, often baked in a tandoor-style oven.",
+    "ingredients": [
+      "Puff pastry",
+      "Lamb or beef",
+      "Onion",
+      "Cumin",
+      "Black pepper",
+      "Egg",
+      "Sesame seeds"
+    ],
+    "steps": [
+      "Mix finely chopped meat with onion, cumin, pepper and salt.",
+      "Cut pastry squares, add filling and fold into triangles; seal well.",
+      "Brush with egg, sprinkle sesame and bake until crisp and browned."
+    ],
+    "photoSearch": "Uzbek samsa Tashkent street food"
+  },
+  {
+    "country": {
+      "id": "ge",
+      "name": "Georgia",
+      "local": "საქართველო",
+      "continent": "Asia",
+      "flag": "🇬🇪",
+      "lat": 42.3154,
+      "lng": 43.3569,
+      "zoom": 5,
+      "overview": "Bakeries sell warm breads and cheese-filled pastries from early morning.",
+      "culture": "Tbilisi vendors sell khachapuri, a Georgian bread filled with melted cheese.",
+      "cities": [
+        "Tbilisi"
+      ]
+    },
+    "id": "khachapuri",
+    "name": "Khachapuri",
+    "local": "ხაჭაპური",
+    "city": "Tbilisi",
+    "lat": 41.7151,
+    "lng": 44.8271,
+    "category": "Bread",
+    "veg": true,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🧀",
+    "desc": "A warm bread boat filled with stretchy cheese, with an optional egg and butter finish.",
+    "culture": "Khachapuri is a Georgian favourite found in bakeries, cafés and market stalls.",
+    "ingredients": [
+      "Bread dough",
+      "Sulguni or mozzarella cheese",
+      "Egg",
+      "Butter",
+      "Yoghurt"
+    ],
+    "steps": [
+      "Shape dough into an oval boat and fill the centre with grated cheese.",
+      "Bake until the crust is golden and the cheese bubbles.",
+      "Add an egg and a small knob of butter if desired; serve hot."
+    ],
+    "photoSearch": "khachapuri Tbilisi Georgia street food"
+  },
+  {
+    "country": {
+      "id": "sn",
+      "name": "Senegal",
+      "local": "Sénégal",
+      "continent": "Africa",
+      "flag": "🇸🇳",
+      "lat": 14.4974,
+      "lng": -14.4524,
+      "zoom": 5,
+      "overview": "Coastal markets and street kitchens prepare rice dishes with fish and vegetables.",
+      "culture": "Dakar's thieboudienne combines fish, rice and vegetables in a richly seasoned tomato base.",
+      "cities": [
+        "Dakar"
+      ]
+    },
+    "id": "thieboudienne",
+    "name": "Thieboudienne",
+    "local": "Ceebu jën",
+    "city": "Dakar",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "category": "Rice",
+    "veg": false,
+    "prep": 35,
+    "cook": 60,
+    "emoji": "🍚",
+    "desc": "Fish and vegetables served with rice cooked in a seasoned tomato broth.",
+    "culture": "A celebrated Senegalese dish, often cooked in a large pot and shared communally.",
+    "ingredients": [
+      "Firm white fish",
+      "Broken rice",
+      "Tomato paste",
+      "Carrot",
+      "Cabbage",
+      "Cassava",
+      "Parsley",
+      "Chilli"
+    ],
+    "steps": [
+      "Season fish with parsley, garlic and chilli; sear and set aside.",
+      "Simmer vegetables in tomato broth until tender, then remove them.",
+      "Cook rice in the seasoned broth; serve with fish and vegetables."
+    ],
+    "photoSearch": "thieboudienne Dakar Senegal street food"
+  },
+  {
+    "country": {
+      "id": "ci",
+      "name": "Côte d’Ivoire",
+      "local": "Côte d’Ivoire",
+      "continent": "Africa",
+      "flag": "🇨🇮",
+      "lat": 7.54,
+      "lng": -5.5471,
+      "zoom": 5,
+      "overview": "Roadside grills and stalls fry plantain to serve alongside spicy sauces.",
+      "culture": "Abidjan alloco vendors fry ripe plantain and serve it with chilli sauce or grilled fish.",
+      "cities": [
+        "Abidjan"
+      ]
+    },
+    "id": "alloco",
+    "name": "Alloco",
+    "local": "Alloco",
+    "city": "Abidjan",
+    "lat": 5.3599,
+    "lng": -4.0083,
+    "category": "Snack",
+    "veg": true,
+    "prep": 10,
+    "cook": 15,
+    "emoji": "🍌",
+    "desc": "Ripe plantain fried until golden and soft, served with a hot pepper sauce.",
+    "culture": "Alloco is a popular evening street snack in Côte d’Ivoire, commonly paired with grilled fish.",
+    "ingredients": [
+      "Ripe plantains",
+      "Oil",
+      "Salt",
+      "Fresh chilli",
+      "Tomato",
+      "Onion",
+      "Lime"
+    ],
+    "steps": [
+      "Peel plantains and cut into diagonal slices; season lightly.",
+      "Fry in batches until golden on the outside and soft inside.",
+      "Blend or chop chilli, tomato, onion and lime into a quick sauce; serve alongside."
+    ],
+    "photoSearch": "alloco Abidjan Ivory Coast street food"
+  },
+  {
+    "country": {
+      "id": "tz",
+      "name": "Tanzania",
+      "local": "Tanzania",
+      "continent": "Africa",
+      "flag": "🇹🇿",
+      "lat": -6.369,
+      "lng": 34.8888,
+      "zoom": 5,
+      "overview": "Zanzibar's Forodhani night market grills seafood and prepares hot local snacks.",
+      "culture": "Urojo, a tangy yellow soup, is served with fritters, potatoes and chutneys at Zanzibar stalls.",
+      "cities": [
+        "Zanzibar City"
+      ]
+    },
+    "id": "urojo",
+    "name": "Urojo",
+    "local": "Urojo",
+    "city": "Zanzibar City",
+    "lat": -6.1659,
+    "lng": 39.2026,
+    "category": "Soup",
+    "veg": true,
+    "prep": 25,
+    "cook": 30,
+    "emoji": "🍲",
+    "desc": "A tangy turmeric-hued soup topped with potatoes, fritters, chutney and crunchy snacks.",
+    "culture": "Also called Zanzibar mix, urojo is a popular evening bowl at Forodhani market.",
+    "ingredients": [
+      "Potatoes",
+      "Chickpea flour",
+      "Turmeric",
+      "Mango or tamarind",
+      "Coconut chutney",
+      "Chilli",
+      "Fried cassava crisps"
+    ],
+    "steps": [
+      "Simmer potatoes with turmeric and a tangy tamarind or mango base.",
+      "Whisk chickpea flour with water and cook into a light, smooth soup; season to taste.",
+      "Ladle into bowls and top with fritters, chutney, chilli and crisp cassava."
+    ],
+    "photoSearch": "Zanzibar urojo soup street food"
+  },
+  {
+    "country": {
+      "id": "mx",
+      "name": "Mexico",
+      "local": "México",
+      "continent": "North America",
+      "flag": "🇲🇽",
+      "lat": 23.63,
+      "lng": -102.55,
+      "zoom": 5,
+      "overview": "Street vendors offer regional specialties from every part of the country.",
+      "culture": "Tlayudas are large toasted tortillas topped with beans, cheese and other Oaxacan ingredients.",
+      "cities": [
+        "Oaxaca"
+      ]
+    },
+    "id": "tlayuda",
+    "name": "Tlayuda",
+    "local": "Tlayuda",
+    "city": "Oaxaca",
+    "lat": 17.0732,
+    "lng": -96.7266,
+    "category": "Flatbread",
+    "veg": true,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🫓",
+    "desc": "A large crisp tortilla spread with beans and topped with cheese, cabbage and salsa.",
+    "culture": "A signature Oaxacan market food, often folded and toasted over charcoal.",
+    "ingredients": [
+      "Large corn tortilla",
+      "Refried beans",
+      "Oaxaca cheese",
+      "Cabbage",
+      "Avocado",
+      "Salsa",
+      "Optional grilled meat"
+    ],
+    "steps": [
+      "Toast the tortilla on a hot griddle until crisp in spots.",
+      "Spread with beans, add cheese and optional meat, then fold in half.",
+      "Toast until the cheese melts; finish with cabbage, avocado and salsa."
+    ],
+    "photoSearch": "tlayuda Oaxaca Mexico street food"
+  },
+  {
+    "country": {
+      "id": "uy",
+      "name": "Uruguay",
+      "local": "Uruguay",
+      "continent": "South America",
+      "flag": "🇺🇾",
+      "lat": -32.5228,
+      "lng": -55.7658,
+      "zoom": 5,
+      "overview": "Market stalls and sandwich counters serve grilled meats and filled rolls.",
+      "culture": "Montevideo chivito stands stack steak, cheese, egg and vegetables into a generous sandwich.",
+      "cities": [
+        "Montevideo"
+      ]
+    },
+    "id": "chivito",
+    "name": "Chivito",
+    "local": "Chivito",
+    "city": "Montevideo",
+    "lat": -34.9011,
+    "lng": -56.1645,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 15,
+    "cook": 15,
+    "emoji": "🥪",
+    "desc": "A hearty steak sandwich layered with mozzarella, ham, egg and fresh toppings.",
+    "culture": "A beloved Uruguayan sandwich, sold in cafés and casual eateries throughout Montevideo.",
+    "ingredients": [
+      "Thin beef steak",
+      "Sandwich roll",
+      "Mozzarella",
+      "Ham",
+      "Egg",
+      "Tomato",
+      "Lettuce",
+      "Mayonnaise"
+    ],
+    "steps": [
+      "Sear the steak quickly in a hot pan and season.",
+      "Fry an egg and warm the roll; melt cheese over the steak.",
+      "Layer steak, ham, egg, tomato and lettuce in the roll; serve hot."
+    ],
+    "photoSearch": "chivito sandwich Montevideo Uruguay"
+  },
+  {
+    "country": {
+      "id": "bo",
+      "name": "Bolivia",
+      "local": "Bolivia",
+      "continent": "South America",
+      "flag": "🇧🇴",
+      "lat": -16.2902,
+      "lng": -63.5887,
+      "zoom": 5,
+      "overview": "Markets serve stuffed pastries and corn-based snacks throughout the day.",
+      "culture": "Salteñas are juicy baked pastries filled with a gently spiced stew, commonly eaten mid-morning.",
+      "cities": [
+        "La Paz"
+      ]
+    },
+    "id": "saltena",
+    "name": "Salteña",
+    "local": "Salteña",
+    "city": "La Paz",
+    "lat": -16.4897,
+    "lng": -68.1193,
+    "category": "Pastry",
+    "veg": false,
+    "prep": 50,
+    "cook": 35,
+    "emoji": "🥟",
+    "desc": "A golden baked pastry with a savoury, slightly sweet and juicy meat filling.",
+    "culture": "A Bolivian bakery and street snack traditionally enjoyed in the morning; eat carefully to keep the juices inside.",
+    "ingredients": [
+      "Pastry dough",
+      "Beef or chicken",
+      "Onion",
+      "Potato",
+      "Peas",
+      "Gelatin-rich stock",
+      "Cumin",
+      "Paprika"
+    ],
+    "steps": [
+      "Cook meat and vegetables in seasoned stock; chill until the filling is firm.",
+      "Fill pastry rounds, seal with a braided edge and place seam-side up.",
+      "Brush with egg and bake until deeply golden; let cool slightly before serving."
+    ],
+    "photoSearch": "salteña La Paz Bolivia street food"
+  },
+  {
+    "country": {
+      "id": "cr",
+      "name": "Costa Rica",
+      "local": "Costa Rica",
+      "continent": "North America",
+      "flag": "🇨🇷",
+      "lat": 9.7489,
+      "lng": -83.7534,
+      "zoom": 6,
+      "overview": "Sodas and market stalls serve hearty rice-and-bean snacks for a quick meal.",
+      "culture": "San José vendors fill folded tortillas with beans, cheese and meat to make a satisfying gallo pinto snack.",
+      "cities": [
+        "San José"
+      ]
+    },
+    "id": "gallo-pinto",
+    "name": "Gallo Pinto",
+    "local": "Gallo pinto",
+    "city": "San José",
+    "lat": 9.9281,
+    "lng": -84.0907,
+    "category": "Rice",
+    "veg": true,
+    "prep": 10,
+    "cook": 15,
+    "emoji": "🍚",
+    "desc": "Rice and black beans fried together with onion, pepper and cilantro.",
+    "culture": "A daily favourite across Costa Rica, served at breakfast or as a quick market meal.",
+    "ingredients": [
+      "Cooked rice",
+      "Black beans",
+      "Onion",
+      "Red bell pepper",
+      "Cilantro",
+      "Salsa Lizano",
+      "Oil"
+    ],
+    "steps": [
+      "Sauté onion and pepper in a little oil until soft.",
+      "Add beans and a splash of their cooking liquid; stir in rice.",
+      "Season with salsa and cilantro and fry until everything is hot."
+    ],
+    "photoSearch": "gallo pinto Costa Rica market food"
+  },
+  {
+    "country": {
+      "id": "jm",
+      "name": "Jamaica",
+      "local": "Jamaica",
+      "continent": "North America",
+      "flag": "🇯🇲",
+      "lat": 18.1096,
+      "lng": -77.2975,
+      "zoom": 6,
+      "overview": "Roadside jerk pans and market stalls serve smoky, spicy island favourites.",
+      "culture": "Kingston jerk vendors cook seasoned meat slowly over pimento wood or charcoal.",
+      "cities": [
+        "Kingston"
+      ]
+    },
+    "id": "jerk-chicken",
+    "name": "Jerk Chicken",
+    "local": "Jerk chicken",
+    "city": "Kingston",
+    "lat": 17.9712,
+    "lng": -76.7936,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 30,
+    "cook": 45,
+    "emoji": "🍗",
+    "desc": "Chicken marinated with allspice, thyme, scallion and Scotch bonnet, then grilled smoky.",
+    "culture": "Jerk cooking is a defining Jamaican tradition, sold from roadside stands and jerk centres.",
+    "ingredients": [
+      "Chicken pieces",
+      "Scallion",
+      "Allspice",
+      "Thyme",
+      "Scotch bonnet",
+      "Garlic",
+      "Ginger",
+      "Lime"
+    ],
+    "steps": [
+      "Blend scallion, allspice, thyme, chilli, garlic, ginger and lime into a marinade.",
+      "Coat chicken and marinate for several hours if possible.",
+      "Grill slowly over charcoal, turning until smoky and cooked through."
+    ],
+    "photoSearch": "Kingston Jamaica jerk chicken street food"
+  },
+  {
+    "country": {
+      "id": "do",
+      "name": "Dominican Republic",
+      "local": "República Dominicana",
+      "continent": "North America",
+      "flag": "🇩🇴",
+      "lat": 18.7357,
+      "lng": -70.1627,
+      "zoom": 6,
+      "overview": "Street carts serve fried snacks and quick sandwiches across the capital.",
+      "culture": "Santo Domingo chimis are griddled burgers with cabbage and a tangy house sauce.",
+      "cities": [
+        "Santo Domingo"
+      ]
+    },
+    "id": "chimi",
+    "name": "Chimi Burger",
+    "local": "Chimi",
+    "city": "Santo Domingo",
+    "lat": 18.4861,
+    "lng": -69.9312,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🍔",
+    "desc": "A seasoned griddled burger topped with shredded cabbage, tomato and a creamy sauce.",
+    "culture": "A late-night street-cart favourite in the Dominican Republic, especially around Santo Domingo.",
+    "ingredients": [
+      "Ground beef",
+      "Burger buns",
+      "Shredded cabbage",
+      "Tomato",
+      "Mayonnaise",
+      "Ketchup",
+      "Worcestershire sauce"
+    ],
+    "steps": [
+      "Season beef, form patties and griddle until browned and cooked through.",
+      "Mix mayonnaise, ketchup and Worcestershire into a quick sauce.",
+      "Toast buns and layer patty, cabbage, tomato and sauce."
+    ],
+    "photoSearch": "Dominican chimi burger Santo Domingo street food"
+  },
+  {
+    "country": {
+      "id": "ec",
+      "name": "Ecuador",
+      "local": "Ecuador",
+      "continent": "South America",
+      "flag": "🇪🇨",
+      "lat": -1.8312,
+      "lng": -78.1834,
+      "zoom": 5,
+      "overview": "Market stalls serve corn, potato and plantain snacks with regional sauces.",
+      "culture": "Quito llapingachos are griddled potato cakes stuffed with cheese, often served with peanut sauce.",
+      "cities": [
+        "Quito"
+      ]
+    },
+    "id": "llapingachos",
+    "name": "Llapingachos",
+    "local": "Llapingachos",
+    "city": "Quito",
+    "lat": -0.1807,
+    "lng": -78.4678,
+    "category": "Snack",
+    "veg": true,
+    "prep": 30,
+    "cook": 20,
+    "emoji": "🥔",
+    "desc": "Golden mashed-potato cakes filled with cheese and served with a savoury sauce.",
+    "culture": "A traditional Ecuadorian market food, often accompanied by avocado, egg or peanut sauce.",
+    "ingredients": [
+      "Potatoes",
+      "Quesillo or mozzarella",
+      "Onion",
+      "Achiote oil",
+      "Peanut sauce",
+      "Avocado"
+    ],
+    "steps": [
+      "Boil and mash potatoes; season with salt and achiote oil.",
+      "Shape into cakes around a little cheese and chill briefly.",
+      "Griddle until browned on both sides and the cheese melts; serve with peanut sauce."
+    ],
+    "photoSearch": "llapingachos Quito Ecuador street food"
+  },
+  {
+    "country": {
+      "id": "gt",
+      "name": "Guatemala",
+      "local": "Guatemala",
+      "continent": "North America",
+      "flag": "🇬🇹",
+      "lat": 15.7835,
+      "lng": -90.2308,
+      "zoom": 5,
+      "overview": "Market cooks prepare corn-based antojitos with beans, meat and fresh salsa.",
+      "culture": "Guatemala City tostadas are crisp corn tortillas topped with refried beans, guacamole or salsa.",
+      "cities": [
+        "Guatemala City"
+      ]
+    },
+    "id": "tostadas-guatemala",
+    "name": "Guatemalan Tostadas",
+    "local": "Tostadas",
+    "city": "Guatemala City",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "category": "Snack",
+    "veg": true,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🌮",
+    "desc": "Crisp corn tortillas layered with refried beans, guacamole, tomato sauce and cheese.",
+    "culture": "A market and street snack with many topping combinations, often served as a small assortment.",
+    "ingredients": [
+      "Corn tortillas",
+      "Refried black beans",
+      "Avocado",
+      "Tomato",
+      "Onion",
+      "Queso fresco",
+      "Coriander"
+    ],
+    "steps": [
+      "Fry or bake tortillas until crisp and drain.",
+      "Mash avocado with lime and salt; prepare a simple tomato salsa.",
+      "Spread beans on each tostada and add guacamole, salsa, cheese and coriander."
+    ],
+    "photoSearch": "Guatemalan tostadas Guatemala City street food"
+  },
+  {
+    "country": {
+      "id": "hn",
+      "name": "Honduras",
+      "local": "Honduras",
+      "continent": "North America",
+      "flag": "🇭🇳",
+      "lat": 15.2,
+      "lng": -86.2419,
+      "zoom": 5,
+      "overview": "Market vendors fill thick corn tortillas with beans, cheese and fresh toppings.",
+      "culture": "Baleadas are a Honduran favourite, commonly sold from small stands for breakfast or a quick snack.",
+      "cities": [
+        "Tegucigalpa"
+      ]
+    },
+    "id": "baleada",
+    "name": "Baleada",
+    "local": "Baleada",
+    "city": "Tegucigalpa",
+    "lat": 14.0723,
+    "lng": -87.1921,
+    "category": "Wrap",
+    "veg": true,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "A soft flour tortilla folded around refried beans, cheese and crema.",
+    "culture": "A classic Honduran street and home food, with simple and fully loaded versions.",
+    "ingredients": [
+      "Flour tortillas",
+      "Refried red beans",
+      "Queso duro or feta",
+      "Crema",
+      "Avocado",
+      "Scrambled egg (optional)"
+    ],
+    "steps": [
+      "Warm tortillas on a dry skillet until soft and pliable.",
+      "Spread refried beans over one half and add cheese and crema.",
+      "Add optional egg or avocado, fold and serve warm."
+    ],
+    "photoSearch": "baleada Honduras Tegucigalpa street food"
+  },
+  {
+    "country": {
+      "id": "pa",
+      "name": "Panama",
+      "local": "Panamá",
+      "continent": "North America",
+      "flag": "🇵🇦",
+      "lat": 8.538,
+      "lng": -80.7821,
+      "zoom": 6,
+      "overview": "Street kiosks serve fried corn cakes with cheese and savoury toppings.",
+      "culture": "Panama City hojaldres are airy fried breads served with breakfast or alongside stewed meats.",
+      "cities": [
+        "Panama City"
+      ]
+    },
+    "id": "hojaldre",
+    "name": "Hojaldre",
+    "local": "Hojaldre",
+    "city": "Panama City",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "category": "Bread",
+    "veg": true,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🍞",
+    "desc": "A fluffy, lightly sweet fried bread with a crisp golden outside.",
+    "culture": "A Panamanian breakfast and market snack, often eaten with cheese or meat.",
+    "ingredients": [
+      "All-purpose flour",
+      "Water",
+      "Sugar",
+      "Salt",
+      "Baking powder",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Mix flour, sugar, salt and baking powder; add water to form a soft dough.",
+      "Knead briefly, rest, then divide and flatten into small rounds.",
+      "Fry in medium-hot oil until puffed and golden on both sides."
+    ],
+    "photoSearch": "Panamanian hojaldre Panama City street food"
+  },
+  {
+    "country": {
+      "id": "ve",
+      "name": "Venezuela",
+      "local": "Venezuela",
+      "continent": "South America",
+      "flag": "🇻🇪",
+      "lat": 6.4238,
+      "lng": -66.5897,
+      "zoom": 5,
+      "overview": "Areperas and roadside grills fill corn cakes with savoury combinations.",
+      "culture": "Caracas arepa stands serve grilled corn pockets with fillings such as shredded beef and cheese.",
+      "cities": [
+        "Caracas"
+      ]
+    },
+    "id": "arepa-reina",
+    "name": "Arepa Reina Pepiada",
+    "local": "Reina pepiada",
+    "city": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 25,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "A grilled corn cake stuffed with a creamy chicken, avocado and coriander filling.",
+    "culture": "Arepas are a Venezuelan staple sold at specialist areperas and street counters throughout the day.",
+    "ingredients": [
+      "Pre-cooked cornmeal",
+      "Warm water",
+      "Salt",
+      "Cooked shredded chicken",
+      "Avocado",
+      "Mayonnaise",
+      "Coriander",
+      "Lime"
+    ],
+    "steps": [
+      "Mix cornmeal, water and salt into a soft dough; shape into thick discs.",
+      "Griddle arepas until browned, then finish in the oven until cooked through.",
+      "Mix chicken with mashed avocado, mayonnaise, coriander and lime; split and fill the arepas."
+    ],
+    "photoSearch": "reina pepiada Caracas Venezuela arepa street food"
+  },
+  {
+    "country": {
+      "id": "br",
+      "name": "Brazil",
+      "local": "Brasil",
+      "continent": "South America",
+      "flag": "🇧🇷",
+      "lat": -14.235,
+      "lng": -51.9253,
+      "zoom": 4,
+      "overview": "Beachside carts and market stalls serve tapioca pancakes with sweet and savoury fillings.",
+      "culture": "In Recife, tapioca is made from hydrated cassava starch and cooked on a hot pan until it sets.",
+      "cities": [
+        "Recife"
+      ]
+    },
+    "id": "tapioca-recife",
+    "name": "Tapioca",
+    "local": "Tapioca",
+    "city": "Recife",
+    "lat": -8.0476,
+    "lng": -34.877,
+    "category": "Snack",
+    "veg": true,
+    "prep": 10,
+    "cook": 8,
+    "emoji": "🥞",
+    "desc": "A naturally gluten-free cassava-starch pancake folded around cheese, coconut or other fillings.",
+    "culture": "Tapioca carts are common in northeastern Brazil, with fillings ranging from queijo coalho to coconut.",
+    "ingredients": [
+      "Hydrated tapioca starch",
+      "Queijo coalho or mozzarella",
+      "Butter",
+      "Grated coconut (optional)",
+      "Condensed milk (sweet option)"
+    ],
+    "steps": [
+      "Sift hydrated tapioca starch evenly over a hot non-stick pan.",
+      "Cook until the grains bind into a flexible disk; flip briefly.",
+      "Add cheese or a sweet filling, fold and serve warm."
+    ],
+    "photoSearch": "Brazilian tapioca Recife street food cassava crepe"
+  },
+  {
+    "country": {
+      "id": "in",
+      "name": "India",
+      "local": "भारत",
+      "continent": "Asia",
+      "flag": "🇮🇳",
+      "lat": 20.5937,
+      "lng": 78.9629,
+      "zoom": 5,
+      "overview": "Regional chaat and quick snacks are served fresh from busy market and street carts.",
+      "culture": "Street snacks vary widely by region; vendors prepare chaat to order with crisp textures, herbs and tangy chutneys.",
+      "cities": [
+        "Mumbai"
+      ]
+    },
+    "id": "pav-bhaji",
+    "name": "Pav Bhaji",
+    "local": "पाव भाजी",
+    "city": "Mumbai",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "category": "Snack",
+    "veg": true,
+    "prep": 20,
+    "cook": 30,
+    "emoji": "🍛",
+    "desc": "A buttery, spiced mash of vegetables served with toasted bread rolls, chopped onion and lemon.",
+    "culture": "Mumbai's pav bhaji stalls mash vegetables on a hot griddle and serve them with buttered pav.",
+    "ingredients": [
+      "Potatoes",
+      "Cauliflower",
+      "Peas",
+      "Tomatoes",
+      "Onion",
+      "Pav bhaji masala",
+      "Butter",
+      "Bread rolls",
+      "Lemon"
+    ],
+    "steps": [
+      "Boil potatoes, cauliflower and peas until tender.",
+      "Cook onion and tomatoes with pav bhaji masala; add vegetables and mash together on a hot pan.",
+      "Toast split bread rolls with butter and serve beside the bhaji with lemon and onion."
+    ],
+    "photo": {
+      "file": "Mumbai Pav Bhaji! (27560718750).jpg",
+      "author": "Ashwin Kumar",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Pav_Bhaji!_(27560718750).jpg"
+    }
+  },
+  {
+    "country": {
+      "id": "in",
+      "name": "India",
+      "local": "भारत",
+      "continent": "Asia",
+      "flag": "🇮🇳",
+      "lat": 20.5937,
+      "lng": 78.9629,
+      "zoom": 5,
+      "overview": "Regional chaat and quick snacks are served fresh from busy market and street carts.",
+      "culture": "Street snacks vary widely by region; vendors prepare chaat to order with crisp textures, herbs and tangy chutneys.",
+      "cities": [
+        "Mumbai"
+      ]
+    },
+    "id": "vada-pav",
+    "name": "Vada Pav",
+    "local": "वड़ा पाव",
+    "city": "Mumbai",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "category": "Sandwich",
+    "veg": true,
+    "prep": 25,
+    "cook": 20,
+    "emoji": "🍔",
+    "desc": "A spiced potato fritter tucked into a soft pav bun with chutneys and fried green chilli.",
+    "culture": "Often called Mumbai's street-food burger, vada pav is assembled quickly at neighbourhood stalls.",
+    "ingredients": [
+      "Potatoes",
+      "Pav buns",
+      "Green chillies",
+      "Garlic",
+      "Mustard seeds",
+      "Chickpea flour",
+      "Turmeric",
+      "Coriander chutney",
+      "Tamarind chutney",
+      "Oil"
+    ],
+    "steps": [
+      "Mash boiled potatoes with sautéed mustard seeds, garlic, chilli, turmeric and coriander.",
+      "Shape into balls, dip in seasoned chickpea-flour batter and fry until crisp and golden.",
+      "Split and toast pav, spread with chutneys, add the vada and serve hot."
+    ],
+    "photo": {
+      "file": "Jumbo Vada Pav.jpg",
+      "author": "Mayur.thakare",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jumbo_Vada_Pav.jpg"
+    }
+  },
+  {
+    "country": {
+      "id": "jp",
+      "name": "Japan",
+      "local": "日本",
+      "continent": "Asia",
+      "flag": "🇯🇵",
+      "lat": 36.2048,
+      "lng": 138.2529,
+      "zoom": 5,
+      "overview": "Street stalls serve grilled snacks and sweets across Japan.",
+      "culture": "Japanese yatai and festival stalls cook quick regional favourites to order.",
+      "cities": [
+        "Tokyo"
+      ]
+    },
+    "id": "taiyaki",
+    "name": "Taiyaki",
+    "local": "たい焼き",
+    "city": "Tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 15,
+    "cook": 12,
+    "emoji": "🐟",
+    "desc": "A fish-shaped griddled cake traditionally filled with sweet red bean paste.",
+    "culture": "Taiyaki is cooked in shaped irons at shopping streets and festival stalls, often served warm.",
+    "ingredients": [
+      "Flour",
+      "Egg",
+      "Milk",
+      "Sugar",
+      "Baking powder",
+      "Sweet red bean paste",
+      "Oil"
+    ],
+    "steps": [
+      "Whisk flour, egg, milk, sugar and baking powder into a smooth batter.",
+      "Pour batter into a lightly oiled fish-shaped iron and add red bean paste.",
+      "Cover with more batter, close the iron and cook until crisp and golden on both sides."
+    ],
+    "photoSearch": "taiyaki Japanese street food Tokyo"
+  },
+  {
+    "country": {
+      "id": "jp",
+      "name": "Japan",
+      "local": "日本",
+      "continent": "Asia",
+      "flag": "🇯🇵",
+      "lat": 36.2048,
+      "lng": 138.2529,
+      "zoom": 5,
+      "overview": "Street stalls serve grilled snacks and sweets across Japan.",
+      "culture": "Japanese yatai and festival stalls cook quick regional favourites to order.",
+      "cities": [
+        "Osaka"
+      ]
+    },
+    "id": "okonomiyaki-osaka",
+    "name": "Okonomiyaki",
+    "local": "お好み焼き",
+    "city": "Osaka",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🥞",
+    "desc": "A savoury cabbage pancake cooked on a hot griddle and topped with sauce, mayonnaise and bonito flakes.",
+    "culture": "Osaka's lively okonomiyaki counters grill each pancake in front of diners.",
+    "ingredients": [
+      "Flour",
+      "Eggs",
+      "Cabbage",
+      "Dashi",
+      "Pork belly or prawns",
+      "Okonomiyaki sauce",
+      "Mayonnaise",
+      "Spring onion"
+    ],
+    "steps": [
+      "Mix flour, egg and dashi; fold through shredded cabbage and chosen filling.",
+      "Spread into a thick round on a hot oiled griddle and cook until browned through.",
+      "Flip, cook the second side, then top with sauce, mayonnaise and spring onion."
+    ],
+    "photoSearch": "Osaka okonomiyaki street food"
+  },
+  {
+    "country": {
+      "id": "kr",
+      "name": "South Korea",
+      "local": "대한민국",
+      "continent": "Asia",
+      "flag": "🇰🇷",
+      "lat": 35.9078,
+      "lng": 127.7669,
+      "zoom": 6,
+      "overview": "Market alleys and pojangmacha stalls serve hot snacks late into the evening.",
+      "culture": "Korean street vendors prepare sweet, spicy and savoury snacks fresh on griddles.",
+      "cities": [
+        "Busan"
+      ]
+    },
+    "id": "hotteok-busan",
+    "name": "Hotteok",
+    "local": "호떡",
+    "city": "Busan",
+    "lat": 35.1796,
+    "lng": 129.0756,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 30,
+    "cook": 15,
+    "emoji": "🥞",
+    "desc": "A chewy filled pancake griddled until crisp outside, with a warm brown-sugar and nut centre.",
+    "culture": "Hotteok carts are especially popular in Busan markets during colder months.",
+    "ingredients": [
+      "Flour",
+      "Yeast",
+      "Warm water",
+      "Brown sugar",
+      "Cinnamon",
+      "Chopped peanuts",
+      "Oil"
+    ],
+    "steps": [
+      "Mix flour, yeast and warm water into a soft dough and let it rise.",
+      "Fill dough portions with brown sugar, cinnamon and peanuts; seal into balls.",
+      "Press flat on an oiled griddle and cook until crisp and caramelised on both sides."
+    ],
+    "photoSearch": "Busan hotteok Korean street food"
+  },
+  {
+    "country": {
+      "id": "vn",
+      "name": "Vietnam",
+      "local": "Việt Nam",
+      "continent": "Asia",
+      "flag": "🇻🇳",
+      "lat": 14.0583,
+      "lng": 108.2772,
+      "zoom": 5,
+      "overview": "Sidewalk kitchens turn rice flour, herbs and fresh produce into quick meals.",
+      "culture": "Vietnamese street stalls serve regional dishes with fresh herbs and dipping sauces.",
+      "cities": [
+        "Ho Chi Minh City"
+      ]
+    },
+    "id": "banh-xeo",
+    "name": "Bánh Xèo",
+    "local": "Bánh xèo",
+    "city": "Ho Chi Minh City",
+    "lat": 10.8231,
+    "lng": 106.6297,
+    "category": "Snack",
+    "veg": false,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🥞",
+    "desc": "A crisp turmeric rice-flour pancake filled with shrimp, pork and bean sprouts, eaten with herbs.",
+    "culture": "Southern bánh xèo is folded around its savoury filling and wrapped in leaves with herbs.",
+    "ingredients": [
+      "Rice flour",
+      "Coconut milk",
+      "Turmeric",
+      "Shrimp",
+      "Pork",
+      "Bean sprouts",
+      "Lettuce and herbs",
+      "Fish sauce"
+    ],
+    "steps": [
+      "Whisk rice flour with coconut milk, water and turmeric into a thin batter.",
+      "Pour into a hot oiled pan; add shrimp, pork and bean sprouts, then cover briefly.",
+      "Fold the crisp pancake and serve with lettuce, herbs and dipping sauce."
+    ],
+    "photo": {
+      "file": "Bánh xèo.jpg",
+      "author": "DuyTran16",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o.jpg"
+    }
+  },
+  {
+    "country": {
+      "id": "cn",
+      "name": "China",
+      "local": "中国",
+      "continent": "Asia",
+      "flag": "🇨🇳",
+      "lat": 35.8617,
+      "lng": 104.1954,
+      "zoom": 4,
+      "overview": "Regional markets offer breads, skewers and quick bites shaped by local traditions.",
+      "culture": "Chinese street snacks vary from one city and province to another.",
+      "cities": [
+        "Xi'an"
+      ]
+    },
+    "id": "roujiamo",
+    "name": "Roujiamo",
+    "local": "肉夹馍",
+    "city": "Xi'an",
+    "lat": 34.3416,
+    "lng": 108.9398,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 25,
+    "cook": 90,
+    "emoji": "🥙",
+    "desc": "A crisp baked flatbread split and packed with finely chopped, slow-braised spiced meat.",
+    "culture": "Often called a Chinese-style burger, roujiamo is a famous quick bite in Xi'an.",
+    "ingredients": [
+      "Pork shoulder",
+      "Flatbread buns",
+      "Star anise",
+      "Cinnamon",
+      "Ginger",
+      "Soy sauce",
+      "Spring onion"
+    ],
+    "steps": [
+      "Braise pork with ginger, spices and soy until very tender.",
+      "Bake or toast round flatbreads until lightly crisp outside.",
+      "Chop the meat with a little braising liquid, split the bread and fill generously."
+    ],
+    "photoSearch": "roujiamo Xi'an street food"
+  },
+  {
+    "country": {
+      "id": "id",
+      "name": "Indonesia",
+      "local": "Indonesia",
+      "continent": "Asia",
+      "flag": "🇮🇩",
+      "lat": -0.7893,
+      "lng": 113.9213,
+      "zoom": 4,
+      "overview": "Night markets and roadside carts cook skewers, noodles and stuffed pancakes.",
+      "culture": "Indonesian street food reflects the country's many islands and local spice traditions.",
+      "cities": [
+        "Jakarta"
+      ]
+    },
+    "id": "martabak-manis",
+    "name": "Martabak Manis",
+    "local": "Martabak manis",
+    "city": "Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🥞",
+    "desc": "A thick, soft griddle pancake filled with chocolate, peanuts, cheese or condensed milk.",
+    "culture": "Evening martabak carts make the oversized pancake fresh, fold it, and cut it into shareable squares.",
+    "ingredients": [
+      "Flour",
+      "Egg",
+      "Milk",
+      "Sugar",
+      "Baking powder",
+      "Butter",
+      "Chocolate sprinkles",
+      "Peanuts",
+      "Condensed milk"
+    ],
+    "steps": [
+      "Whisk flour, milk, egg and leavening into a thick batter; let it rest.",
+      "Pour into a covered pan and cook slowly until bubbles form and the top sets.",
+      "Spread with butter and toppings, fold in half and cut into pieces."
+    ],
+    "photoSearch": "martabak manis Jakarta street food"
+  },
+  {
+    "country": {
+      "id": "th",
+      "name": "Thailand",
+      "local": "ประเทศไทย",
+      "continent": "Asia",
+      "flag": "🇹🇭",
+      "lat": 15.87,
+      "lng": 100.9925,
+      "zoom": 5,
+      "overview": "Night markets and food carts serve grilled skewers and coconut sweets.",
+      "culture": "Thai street vendors cook small, bold-flavoured dishes rapidly over charcoal and hot pans.",
+      "cities": [
+        "Bangkok"
+      ]
+    },
+    "id": "moo-ping",
+    "name": "Moo Ping",
+    "local": "หมูปิ้ง",
+    "city": "Bangkok",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 30,
+    "cook": 12,
+    "emoji": "🍢",
+    "desc": "Charcoal-grilled pork skewers marinated with garlic, coriander root and a lightly sweet coconut sauce.",
+    "culture": "Moo ping carts serve hot skewers with sticky rice as a quick breakfast or snack.",
+    "ingredients": [
+      "Pork shoulder",
+      "Coconut milk",
+      "Garlic",
+      "Coriander root",
+      "Oyster sauce",
+      "Palm sugar",
+      "Fish sauce",
+      "Sticky rice"
+    ],
+    "steps": [
+      "Slice pork thinly and marinate with coconut milk, garlic, coriander and sauces.",
+      "Thread onto skewers and grill, turning and brushing with marinade.",
+      "Serve smoky and hot with sticky rice."
+    ],
+    "photoSearch": "moo ping Bangkok Thai street food pork skewers"
+  },
+  {
+    "country": {
+      "id": "mx",
+      "name": "Mexico",
+      "local": "México",
+      "continent": "North America",
+      "flag": "🇲🇽",
+      "lat": 23.6345,
+      "lng": -102.5528,
+      "zoom": 4,
+      "overview": "Street stands and market stalls prepare corn-based regional favourites to order.",
+      "culture": "Mexican street food is deeply regional, with corn, chillies and fresh toppings at its heart.",
+      "cities": [
+        "Oaxaca"
+      ]
+    },
+    "id": "tlayuda-oaxaca",
+    "name": "Tlayuda",
+    "local": "Tlayuda",
+    "city": "Oaxaca",
+    "lat": 17.0732,
+    "lng": -96.7266,
+    "category": "Flatbread",
+    "veg": false,
+    "prep": 20,
+    "cook": 15,
+    "emoji": "🫓",
+    "desc": "A large crisp toasted tortilla layered with beans, cheese, cabbage and grilled meat.",
+    "culture": "Oaxaca's market cooks toast tlayudas over charcoal and fold them for serving.",
+    "ingredients": [
+      "Large corn tortillas",
+      "Refried beans",
+      "Oaxacan cheese",
+      "Cabbage",
+      "Avocado",
+      "Tomato",
+      "Grilled beef or chorizo",
+      "Salsa"
+    ],
+    "steps": [
+      "Toast a large tortilla on a hot griddle until crisp at the edges.",
+      "Spread with beans and add cheese, cabbage and chosen grilled filling.",
+      "Fold or serve open with salsa and avocado."
+    ],
+    "photoSearch": "tlayuda Oaxaca street food"
+  },
+  {
+    "country": {
+      "id": "in",
+      "name": "India",
+      "local": "भारत",
+      "continent": "Asia",
+      "flag": "🇮🇳",
+      "lat": 20.5937,
+      "lng": 78.9629,
+      "zoom": 5,
+      "overview": "Regional chaat and quick snacks are served fresh from busy market and street carts.",
+      "culture": "Street snacks vary widely by region; vendors prepare chaat to order with crisp textures, herbs and tangy chutneys.",
+      "cities": [
+        "Pune"
+      ]
+    },
+    "id": "misal-pav",
+    "name": "Misal Pav",
+    "local": "मिसळ पाव",
+    "city": "Pune",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "category": "Snack",
+    "veg": true,
+    "prep": 20,
+    "cook": 45,
+    "emoji": "🍛",
+    "desc": "A spicy sprouted-bean curry topped with crunchy farsan, onion and coriander, served with pav.",
+    "culture": "Pune's misal shops serve the curry with pav and let diners adjust the heat with tarri.",
+    "ingredients": [
+      "Sprouted moth beans",
+      "Onion",
+      "Tomato",
+      "Goda masala",
+      "Chilli powder",
+      "Farsan",
+      "Coriander",
+      "Lemon",
+      "Pav"
+    ],
+    "steps": [
+      "Pressure-cook sprouts until tender and prepare a spiced onion-tomato gravy.",
+      "Simmer the sprouts in the gravy; add hot tarri to taste.",
+      "Top with farsan, onion, coriander and lemon; serve with pav."
+    ],
+    "photoSearch": "Pune misal pav street food"
+  },
+  {
+    "country": {
+      "id": "ma",
+      "name": "Morocco",
+      "local": "المغرب",
+      "continent": "Africa",
+      "flag": "🇲🇦",
+      "lat": 31.7917,
+      "lng": -7.0926,
+      "zoom": 5,
+      "overview": "Medina bakeries and market stalls make fried breads and pastries throughout the day.",
+      "culture": "Moroccan street snacks are often cooked fresh and shared with mint tea.",
+      "cities": [
+        "Casablanca"
+      ]
+    },
+    "id": "sfenj",
+    "name": "Sfenj",
+    "local": "سفنج",
+    "city": "Casablanca",
+    "lat": 33.5731,
+    "lng": -7.5898,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 30,
+    "cook": 20,
+    "emoji": "🍩",
+    "desc": "An airy, chewy Moroccan doughnut fried in rings and served plain or dusted with sugar.",
+    "culture": "Sfenj sellers fry the dough to order in large pans, especially for breakfast and afternoon tea.",
+    "ingredients": [
+      "Flour",
+      "Warm water",
+      "Yeast",
+      "Salt",
+      "Sugar",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Mix flour, yeast, salt and warm water into a sticky dough; let it rise until doubled.",
+      "Wet hands, shape dough into rings and gently stretch the centre.",
+      "Fry in hot oil, turning once, until deep golden; drain and serve warm."
+    ],
+    "photoSearch": "sfenj Moroccan street food Casablanca"
+  },
+  {
+    "country": {
+      "id": "tw",
+      "name": "Taiwan",
+      "local": "臺灣",
+      "continent": "Asia",
+      "flag": "🇹🇼",
+      "lat": 23.6978,
+      "lng": 120.9605,
+      "zoom": 7,
+      "overview": "Night markets are packed with stalls cooking snacks to order.",
+      "culture": "Taiwanese night-market vendors serve a wide variety of quick local bites.",
+      "cities": [
+        "Taipei"
+      ]
+    },
+    "id": "gua-bao-taipei",
+    "name": "Gua Bao",
+    "local": "割包",
+    "city": "Taipei",
+    "lat": 25.033,
+    "lng": 121.5654,
+    "category": "Sandwich",
+    "veg": false,
+    "prep": 20,
+    "cook": 90,
+    "emoji": "🥙",
+    "desc": "A fluffy folded steamed bun filled with braised pork belly, pickled mustard greens and crushed peanuts.",
+    "culture": "Taipei night markets serve the soft folded bun as a handheld snack with sweet, savoury and tangy flavours.",
+    "ingredients": [
+      "Steamed bao buns",
+      "Pork belly",
+      "Soy sauce",
+      "Five-spice powder",
+      "Pickled mustard greens",
+      "Peanuts",
+      "Coriander"
+    ],
+    "steps": [
+      "Braise pork belly with soy sauce, sugar and five-spice until tender.",
+      "Warm steamed buns and prepare chopped pickles, peanuts and coriander.",
+      "Fill each folded bun with pork and toppings; serve warm."
+    ],
+    "photoSearch": "Taipei gua bao Taiwanese street food"
+  },
+  {
+    "country": {
+      "id": "my",
+      "name": "Malaysia",
+      "local": "Malaysia",
+      "continent": "Asia",
+      "flag": "🇲🇾",
+      "lat": 4.2105,
+      "lng": 101.9758,
+      "zoom": 5,
+      "overview": "Hawker centres and roadside stalls serve fresh griddled snacks.",
+      "culture": "Malaysian street snacks bring together Malay, Chinese and Indian influences.",
+      "cities": [
+        "Kuala Lumpur"
+      ]
+    },
+    "id": "apam-balik",
+    "name": "Apam Balik",
+    "local": "Apam balik",
+    "city": "Kuala Lumpur",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 15,
+    "cook": 20,
+    "emoji": "🥞",
+    "desc": "A fluffy griddled pancake folded around crushed peanuts, sugar and sweet corn.",
+    "culture": "Apam balik stalls cook the pancake to order in a round pan and fold it while warm.",
+    "ingredients": [
+      "Flour",
+      "Egg",
+      "Milk",
+      "Sugar",
+      "Baking powder",
+      "Crushed peanuts",
+      "Sweet corn",
+      "Butter"
+    ],
+    "steps": [
+      "Whisk flour, egg, milk, sugar and baking powder into a smooth batter.",
+      "Pour into a warm greased pan and cook covered until bubbles form.",
+      "Add peanuts, corn and butter, fold the pancake and cook until golden."
+    ],
+    "photoSearch": "apam balik Kuala Lumpur street food"
+  },
+  {
+    "country": {
+      "id": "ke",
+      "name": "Kenya",
+      "local": "Kenya",
+      "continent": "Africa",
+      "flag": "🇰🇪",
+      "lat": -0.0236,
+      "lng": 37.9062,
+      "zoom": 5,
+      "overview": "Roadside grills and market stalls serve filling local snacks.",
+      "culture": "Nairobi street vendors grill and serve snacks with kachumbari and chilli.",
+      "cities": [
+        "Nairobi"
+      ]
+    },
+    "id": "mutura",
+    "name": "Mutura",
+    "local": "Mutura",
+    "city": "Nairobi",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 35,
+    "cook": 30,
+    "emoji": "🌭",
+    "desc": "A Kenyan grilled sausage traditionally filled with seasoned meat and served hot with kachumbari.",
+    "culture": "Mutura is grilled over charcoal at evening street stalls and eaten freshly sliced.",
+    "ingredients": [
+      "Sausage casing",
+      "Minced beef or goat",
+      "Onion",
+      "Coriander",
+      "Chilli",
+      "Salt",
+      "Tomato",
+      "Lemon"
+    ],
+    "steps": [
+      "Season minced meat with onion, coriander, chilli and salt.",
+      "Fill prepared casing, secure the ends and simmer until cooked through.",
+      "Grill over charcoal until browned; slice and serve with tomato-onion kachumbari."
+    ],
+    "photoSearch": "mutura Nairobi Kenyan street food"
+  },
+  {
+    "country": {
+      "id": "gh",
+      "name": "Ghana",
+      "local": "Ghana",
+      "continent": "Africa",
+      "flag": "🇬🇭",
+      "lat": 7.9465,
+      "lng": -1.0232,
+      "zoom": 5,
+      "overview": "Markets and roadside chop bars serve beloved local dishes throughout the day.",
+      "culture": "Accra street-food vendors pair spicy stews and beans with rice or fried plantain.",
+      "cities": [
+        "Accra"
+      ]
+    },
+    "id": "waakye-accra",
+    "name": "Waakye",
+    "local": "Waakye",
+    "city": "Accra",
+    "lat": 5.6037,
+    "lng": -0.187,
+    "category": "Rice",
+    "veg": true,
+    "prep": 15,
+    "cook": 60,
+    "emoji": "🍚",
+    "desc": "Rice and beans cooked together and served with shito, gari, spaghetti and optional stew.",
+    "culture": "Waakye is a popular Ghanaian breakfast and lunch sold from market stalls and street vendors.",
+    "ingredients": [
+      "Rice",
+      "Black-eyed peas",
+      "Dried millet leaves or sorghum leaves",
+      "Salt",
+      "Shito",
+      "Gari",
+      "Spaghetti",
+      "Boiled egg (optional)"
+    ],
+    "steps": [
+      "Soak beans, then simmer with millet leaves until partly tender.",
+      "Add washed rice and salt; cook until the rice and beans are soft.",
+      "Serve with shito and favourite accompaniments such as gari, spaghetti or egg."
+    ],
+    "photoSearch": "waakye Accra Ghana street food"
+  },
+  {
+    "country": {
+      "id": "ng",
+      "name": "Nigeria",
+      "local": "Nigeria",
+      "continent": "Africa",
+      "flag": "🇳🇬",
+      "lat": 9.082,
+      "lng": 8.6753,
+      "zoom": 5,
+      "overview": "Roadside bukas and market stalls sell savoury snacks freshly fried.",
+      "culture": "Akara sellers fry bean batter in small batches for breakfast and market snacks.",
+      "cities": [
+        "Lagos"
+      ]
+    },
+    "id": "akara-lagos",
+    "name": "Akara",
+    "local": "Àkàrà",
+    "city": "Lagos",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "category": "Snack",
+    "veg": true,
+    "prep": 20,
+    "cook": 20,
+    "emoji": "🧆",
+    "desc": "Crisp Nigerian black-eyed-pea fritters with a soft, savoury centre and gentle pepper heat.",
+    "culture": "Street vendors fry akara to order and often serve it with bread or pap.",
+    "ingredients": [
+      "Black-eyed peas",
+      "Onion",
+      "Red pepper",
+      "Salt",
+      "Neutral oil"
+    ],
+    "steps": [
+      "Soak and peel black-eyed peas, then blend with onion and pepper into a thick batter.",
+      "Beat the batter briefly to make it airy and season with salt.",
+      "Drop spoonfuls into hot oil and fry, turning, until crisp and cooked through."
+    ],
+    "photoSearch": "akara Lagos Nigerian street food bean fritters"
+  },
+  {
+    "country": {
+      "id": "sn",
+      "name": "Senegal",
+      "local": "Sénégal",
+      "continent": "Africa",
+      "flag": "🇸🇳",
+      "lat": 14.4974,
+      "lng": -14.4524,
+      "zoom": 5,
+      "overview": "Dakar markets and street corners serve pastries and fish dishes.",
+      "culture": "Fataya vendors fry crisp savoury pastries and sell them with spicy onion sauce.",
+      "cities": [
+        "Dakar"
+      ]
+    },
+    "id": "fataya-dakar",
+    "name": "Fataya",
+    "local": "Fataya",
+    "city": "Dakar",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "category": "Snack",
+    "veg": false,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🥟",
+    "desc": "A crisp fried pastry filled with fish or seasoned meat and served with spicy onion sauce.",
+    "culture": "A familiar Dakar street snack, fataya is eaten hot with a tangy chilli sauce.",
+    "ingredients": [
+      "Flour",
+      "Water",
+      "Oil",
+      "Canned tuna or minced meat",
+      "Onion",
+      "Parsley",
+      "Chilli",
+      "Tomato paste"
+    ],
+    "steps": [
+      "Mix flour, water, oil and salt into a firm dough; rest and roll thin.",
+      "Cook the filling with onion, parsley and chilli, then cool slightly.",
+      "Fill and seal pastry rounds; fry until golden and serve with spicy sauce."
+    ],
+    "photoSearch": "fataya Dakar Senegal street food"
+  },
+  {
+    "country": {
+      "id": "pe",
+      "name": "Peru",
+      "local": "Perú",
+      "continent": "South America",
+      "flag": "🇵🇪",
+      "lat": -9.19,
+      "lng": -75.0152,
+      "zoom": 5,
+      "overview": "Market carts and street stands serve sweet fried dough and savoury snacks.",
+      "culture": "Lima picarones are fried to order and traditionally drizzled with chancaca syrup.",
+      "cities": [
+        "Lima"
+      ]
+    },
+    "id": "picarones-lima",
+    "name": "Picarones",
+    "local": "Picarones",
+    "city": "Lima",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "category": "Dessert",
+    "veg": true,
+    "prep": 35,
+    "cook": 20,
+    "emoji": "🍩",
+    "desc": "Light pumpkin-and-sweet-potato dough rings fried crisp and served with spiced chancaca syrup.",
+    "culture": "Picarones are a beloved Lima street dessert, especially around evening plazas and markets.",
+    "ingredients": [
+      "Pumpkin",
+      "Sweet potato",
+      "Flour",
+      "Yeast",
+      "Anise",
+      "Brown sugar",
+      "Cinnamon",
+      "Cloves"
+    ],
+    "steps": [
+      "Cook and mash pumpkin and sweet potato; mix with flour, yeast and anise into a sticky dough.",
+      "Let rise, then shape portions into rings with wet hands.",
+      "Fry until golden and drizzle with syrup simmered from brown sugar and spices."
+    ],
+    "photoSearch": "picarones Lima Peru street food"
+  },
+  {
+    "country": {
+      "id": "co",
+      "name": "Colombia",
+      "local": "Colombia",
+      "continent": "South America",
+      "flag": "🇨🇴",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "zoom": 5,
+      "overview": "Coastal street stalls fry corn cakes filled with cheese and egg.",
+      "culture": "Cartagena vendors serve hot arepa de huevo from large pans of oil.",
+      "cities": [
+        "Cartagena"
+      ]
+    },
+    "id": "arepa-huevo-cartagena",
+    "name": "Arepa de Huevo",
+    "local": "Arepa de huevo",
+    "city": "Cartagena",
+    "lat": 10.391,
+    "lng": -75.5144,
+    "category": "Snack",
+    "veg": false,
+    "prep": 30,
+    "cook": 20,
+    "emoji": "🫓",
+    "desc": "A crisp corn arepa opened, filled with egg and fried again until the centre sets.",
+    "culture": "This golden egg-filled arepa is a signature street snack of Colombia's Caribbean coast.",
+    "ingredients": [
+      "Masarepa corn flour",
+      "Warm water",
+      "Salt",
+      "Eggs",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Mix masarepa, warm water and salt; shape and fry arepas until a pocket begins to form.",
+      "Carefully open each arepa and add a raw egg.",
+      "Seal the opening and fry again until crisp and the egg is cooked."
+    ],
+    "photoSearch": "Cartagena arepa de huevo Colombian street food"
+  },
+  {
+    "country": {
+      "id": "tr",
+      "name": "Türkiye",
+      "local": "Türkiye",
+      "continent": "Asia",
+      "flag": "🇹🇷",
+      "lat": 38.9637,
+      "lng": 35.2433,
+      "zoom": 5,
+      "overview": "Istanbul's waterfront and neighbourhood stands serve quick baked potatoes with abundant toppings.",
+      "culture": "Kumpir shops let customers choose from a long counter of toppings.",
+      "cities": [
+        "Istanbul"
+      ]
+    },
+    "id": "kumpir-istanbul",
+    "name": "Kumpir",
+    "local": "Kumpir",
+    "city": "Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "category": "Snack",
+    "veg": true,
+    "prep": 10,
+    "cook": 70,
+    "emoji": "🥔",
+    "desc": "A baked potato mashed with butter and cheese, then piled with toppings such as olives, corn and pickles.",
+    "culture": "Kumpir is especially associated with Istanbul's Ortaköy waterfront stalls.",
+    "ingredients": [
+      "Large baking potatoes",
+      "Butter",
+      "Cheddar cheese",
+      "Corn",
+      "Olives",
+      "Pickles",
+      "Red cabbage",
+      "Salt"
+    ],
+    "steps": [
+      "Bake potatoes until the skins are crisp and the centres soft.",
+      "Split each potato and mash the inside with butter, cheese and salt.",
+      "Add toppings of choice and serve hot."
+    ],
+    "photoSearch": "Istanbul kumpir street food baked potato"
+  },
+  {
+    "country": {
+      "id": "ph",
+      "name": "Philippines",
+      "local": "Pilipinas",
+      "continent": "Asia",
+      "flag": "🇵🇭",
+      "lat": 12.8797,
+      "lng": 121.774,
+      "zoom": 5,
+      "overview": "Night markets and roadside grills serve skewers and quick snacks.",
+      "culture": "Manila street grills turn chicken intestines into smoky skewers glazed with sweet-savoury sauce.",
+      "cities": [
+        "Manila"
+      ]
+    },
+    "id": "isaw-manila",
+    "name": "Isaw",
+    "local": "Isaw",
+    "city": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "category": "Grilled",
+    "veg": false,
+    "prep": 25,
+    "cook": 20,
+    "emoji": "🍢",
+    "desc": "Marinated chicken-intestine skewers grilled over charcoal and dipped in vinegar or barbecue sauce.",
+    "culture": "Isaw is a popular after-school and evening street snack cooked over smoky charcoal grills.",
+    "ingredients": [
+      "Cleaned chicken intestines",
+      "Vinegar",
+      "Soy sauce",
+      "Garlic",
+      "Bay leaves",
+      "Peppercorns",
+      "Brown sugar",
+      "Barbecue sauce"
+    ],
+    "steps": [
+      "Simmer cleaned intestines with vinegar, garlic, bay leaves and pepper until tender.",
+      "Thread onto skewers and brush with a sweet-savoury marinade.",
+      "Grill over charcoal until lightly charred and serve with spiced vinegar."
+    ],
+    "photoSearch": "Manila isaw Filipino street food grilled skewers"
+  },
+  {
+    "country": {
+      "id": "kr",
+      "name": "South Korea",
+      "local": "대한민국",
+      "continent": "Asia",
+      "flag": "🇰🇷",
+      "lat": 35.9078,
+      "lng": 127.7669,
+      "zoom": 6,
+      "overview": "Market alleys and pojangmacha stalls serve hot snacks late into the evening.",
+      "culture": "Korean street vendors prepare sweet, spicy and savoury snacks fresh on griddles.",
+      "cities": [
+        "Busan"
+      ]
+    },
+    "id": "eomuk-busan",
+    "name": "Eomuk",
+    "local": "어묵",
+    "city": "Busan",
+    "lat": 35.1796,
+    "lng": 129.0756,
+    "category": "Snack",
+    "veg": false,
+    "prep": 15,
+    "cook": 20,
+    "emoji": "🍢",
+    "desc": "Tender fish cakes threaded on skewers and served hot in a light savoury broth.",
+    "culture": "Busan market carts serve eomuk skewers from warm broth, often with a cup of the broth on the side.",
+    "ingredients": [
+      "Korean fish cake sheets",
+      "Anchovy stock",
+      "Daikon",
+      "Spring onion",
+      "Soy sauce",
+      "Chilli (optional)"
+    ],
+    "steps": [
+      "Simmer daikon in anchovy stock until the broth is flavourful.",
+      "Fold fish cake sheets and thread onto skewers; warm them gently in the broth.",
+      "Serve hot with broth and a little soy or chilli sauce."
+    ],
+    "photoSearch": "Busan eomuk fish cake street food"
+  },
+  {
+    "country": {
+      "id": "tn",
+      "name": "Tunisia",
+      "local": "تونس",
+      "continent": "Africa",
+      "flag": "🇹🇳",
+      "lat": 33.8869,
+      "lng": 9.5375,
+      "zoom": 6,
+      "overview": "Street vendors and cafés serve flaky griddled breads and crisp harissa-spiced snacks.",
+      "culture": "Tunisian mlawi is a thin, flaky semolina flatbread often folded around savoury sandwich fillings.",
+      "cities": [
+        "Tunis"
+      ]
+    },
+    "id": "mlawi-tunisia",
+    "name": "Mlawi",
+    "local": "ملاوي",
+    "city": "Tunis",
+    "lat": 36.8065,
+    "lng": 10.1815,
+    "category": "Flatbread",
+    "veg": false,
+    "prep": 25,
+    "cook": 15,
+    "emoji": "🫓",
+    "desc": "A flaky, pan-cooked semolina flatbread folded around fillings such as tuna, egg, cheese or harissa.",
+    "culture": "Mlawi is a well-known Tunisian street sandwich; vendors fill the layered bread to order.",
+    "ingredients": [
+      "Fine semolina",
+      "Flour",
+      "Warm water",
+      "Salt",
+      "Olive oil",
+      "Tuna, egg or cheese for filling",
+      "Harissa"
+    ],
+    "steps": [
+      "Mix semolina, flour, salt and warm water into a soft dough; rest until relaxed.",
+      "Stretch dough thin, brush with oil, fold into layers and roll into a coil.",
+      "Flatten and cook on a hot griddle until golden; split and fill with harissa and chosen toppings."
+    ],
+    "photoSearch": "Tunisian mlawi street food Tunis"
+  }
+]
