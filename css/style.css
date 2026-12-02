@@ -445,7 +445,7 @@ body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-
   body.auth-pending{min-height:100vh;background:#faf9f6}
   body.auth-pending>:not(.auth-loading){visibility:hidden}
   .auth-loading{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:#faf9f6}
-  .auth-loading img{width:82px;height:82px;object-fit:contain;transform-origin:center;animation:chefTurn 1.05s cubic-bezier(.2,.8,.3,1) both}
+  .auth-loading img{width:82px;height:82px;object-fit:contain;transform-origin:center;animation:chefLoadingSpin 1.25s linear infinite}@keyframes chefLoadingSpin{to{transform:rotate(360deg)}}
 }
 @media(max-width:900px) and (prefers-reduced-motion:reduce){.auth-loading img{animation:none}}
 @media(max-width:380px){
@@ -455,4 +455,48 @@ body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-
   header.top .tools select{width:58px;flex-basis:58px}
   header.top .tools .theme-toggle{width:30px}
   header.top .tools a.pill{padding:6px 7px;font-size:.78rem}
+}
+/* Keep mobile content comfortably inset and prevent cards, maps, and headings from clipping. */
+@media(max-width:900px){
+  html,body{max-width:100%;overflow-x:hidden}
+  body{font-size:15px}
+  main,.wrap{min-width:0;max-width:100%}
+  .wrap{width:100%;padding-inline:clamp(13px,4vw,18px)!important}
+  h1,h2,h3,p,a,button,label{overflow-wrap:anywhere}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+  .card,.panel,.social-post,.food-detail-photo,.explore,.two,.msgs{min-width:0;max-width:100%}
+  .food-detail-photo{width:100%}
+  .food-detail-photo img{width:100%;max-height:min(58vh,380px)}
+  #map,.minimap{width:100%!important;max-width:100%;min-width:0;height:clamp(270px,56vh,410px)!important}
+  .search{width:100%;max-width:100%;flex-wrap:wrap}
+  .search>*{min-width:0}
+  .search input{flex:1 1 175px}
+  .related-foods{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mobile-drawer>a{min-width:0}
+  .mobile-drawer>a>.drawer-icon{display:grid;place-items:center;width:25px;height:25px;flex:0 0 25px}
+  .mobile-drawer>a>.drawer-icon svg{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .mobile-drawer>a>span:not(.drawer-icon){width:auto;height:auto;display:block;flex:1;min-width:0;font-size:.94rem}
+}
+@media(max-width:600px){
+  .sec{padding:28px 0}
+  .wrap{padding-inline:14px!important}
+  .hero{padding:38px 0 32px}
+  .hero h1{font-size:clamp(1.75rem,8vw,2.4rem)}
+  .hero p{font-size:1rem}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:11px}
+  .card .body{padding:12px}
+  .food-photo{height:138px!important}
+  #map,.minimap{height:clamp(250px,53vh,360px)!important}
+  .panel,.social-post{padding:14px}
+  .related-foods{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .related-foods .card .body{padding:10px}
+  .auth-standalone .auth-wrap{width:100%;max-width:100%;padding-inline:12px}
+  .auth-standalone .auth-panel{width:min(100%,440px);padding:18px 15px}
+  .auth-standalone .auth-panel input,.auth-standalone .auth-panel button{max-width:100%}
+  footer .cols{grid-template-columns:minmax(0,1fr);gap:14px}
+}
+@media(max-width:380px){
+  .wrap{padding-inline:12px!important}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .related-foods{grid-template-columns:minmax(0,1fr)}
 }
