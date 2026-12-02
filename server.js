@@ -48,6 +48,8 @@ async function redisCommand(command) {
 const stateKey = () => `taste-around:${process.env.VERCEL_ENV || 'production'}:state`;
 const lockKey = () => `${stateKey()}:lock`;
 async function withVercelState(req, res) {
+  const requestUrl = new URL(req.url, APP_URL);
+  if (req.method === 'GET' && VERCEL_READ_ONLY_ROUTES.has(requestUrl.pathname)) return handleVercelReadOnly(req, res, requestUrl);
   const lockToken = randomToken(), deadline = Date.now() + 50_000;
   let locked = false;
   while (Date.now() < deadline) {
@@ -92,6 +94,70 @@ function sessionUser(req) {
   const state = db(), session = state.sessions[digest(raw)];
   if (!session || session.expires < Date.now()) return null;
   return state.users.find(u => u.id === session.userId) || null;
+}
+const VERCEL_READ_ONLY_ROUTES = new Set(['/api/auth/session', '/api/social/profile', '/api/social/connections', '/api/social/notifications', '/api/social/messages', '/api/social/search']);
+async function handleVercelReadOnly(req, res, url) {
+  const stored = await redisCommand(['GET', stateKey()]);
+  const state = normalizeState(stored ? JSON.parse(stored) : emptyState());
+  const raw = (req.headers.cookie || '').split(';').map(s => s.trim()).find(s => s.startsWith('ta_session='))?.slice(11);
+  const session = raw ? state.sessions[digest(raw)] : null;
+  const me = session && session.expires >= Date.now() ? state.users.find(u => u.id === session.userId) || null : null;
+  if (url.pathname === '/api/auth/session') return json(res, 200, { user: me ? publicUser(me) : null });
+
+  const profileData = u => ({ id: u.id, firstName: u.firstName, lastName: u.lastName, name: u.displayName || `${u.firstName} ${u.lastName}`.trim(), username: u.username, avatar: u.avatar || '', bio: u.bio || '' });
+  if (!me && url.pathname !== '/api/social/search') return json(res, 401, { error: 'Please log in to use Taste Around community features.' });
+  const mutual = id => state.follows.some(x => x.from === me.id && x.to === id) && state.follows.some(x => x.from === id && x.to === me.id);
+  if (url.pathname === '/api/social/profile') {
+    const username = url.searchParams.get('username');
+    const profile = username ? state.users.find(u => u.username.toLowerCase() === username.toLowerCase()) : me;
+    if (!profile) return json(res, 404, { error: 'Account not found.' });
+    const profiles = new Map(state.users.map(u => [u.id, profileData(u)]));
+    const posts = state.posts.filter(p => p.userId === profile.id).sort((a, b) => b.createdAt - a.createdAt).map(p => ({
+      ...p,
+      reactors: (p.likes || []).map(id => profiles.get(id)).filter(Boolean),
+      viewers: (p.views || []).map(id => profiles.get(id)).filter(Boolean),
+      comments: (p.comments || []).map(c => ({ ...c, author: profiles.get(c.userId) || { name: c.name || 'Member', username: '' }, replies: (c.replies || []).map(r => ({ ...r, author: profiles.get(r.userId) || { name: r.name || 'Member', username: '' } })) }))
+    }));
+    return json(res, 200, { profile: profileData(profile), posts, own: profile.id === me.id });
+  }
+  if (url.pathname === '/api/social/connections') {
+    const q = (url.searchParams.get('q') || '').toLowerCase();
+    const users = state.users.filter(u => u.id !== me.id && `${u.firstName} ${u.lastName} ${u.username}`.toLowerCase().includes(q)).map(u => ({
+      ...profileData(u), following: state.follows.some(x => x.from === me.id && x.to === u.id),
+      followsBack: state.follows.some(x => x.from === u.id && x.to === me.id), mutual: mutual(u.id)
+    }));
+    return json(res, 200, { users });
+  }
+  if (url.pathname === '/api/social/notifications') {
+    const users = new Map(state.users.map(u => [u.id, profileData(u)]));
+    const notifications = state.notifications.filter(n => n.userId === me.id).slice(0, 50).map(n => ({
+      ...n, fromUser: users.get(n.from),
+      post: state.posts.find(p => p.id === n.postId) ? { text: state.posts.find(p => p.id === n.postId).text } : null
+    }));
+    return json(res, 200, { notifications });
+  }
+  if (url.pathname === '/api/social/messages') {
+    const groupId = url.searchParams.get('group') || '', withUser = url.searchParams.get('with') || '';
+    const profiles = new Map(state.users.map(u => [u.id, profileData(u)]));
+    if (groupId) {
+      const group = state.groups.find(g => g.id === groupId && g.members.includes(me.id));
+      if (!group) return json(res, 404, { error: 'Group not found.' });
+      const messages = state.messages.filter(m => m.groupId === groupId).map(m => ({ ...m, author: profiles.get(m.from) }));
+      return json(res, 200, { messages, group: { ...group, members: group.members.map(id => profiles.get(id)).filter(Boolean) } });
+    }
+    if (withUser) {
+      const target = state.users.find(u => u.username.toLowerCase() === withUser.toLowerCase());
+      if (!target || !mutual(target.id)) return json(res, 403, { error: 'Messaging is available after you follow each other.' });
+      const messages = state.messages.filter(m => !m.groupId && ((m.from === me.id && m.to === target.id) || (m.from === target.id && m.to === me.id))).map(m => ({ ...m, author: profiles.get(m.from) }));
+      return json(res, 200, { messages, withUser: profileData(target) });
+    }
+    const ids = new Set(state.messages.filter(m => !m.groupId && (m.from === me.id || m.to === me.id)).map(m => m.from === me.id ? m.to : m.from));
+    const direct = [...ids].filter(mutual).map(id => ({ type: 'direct', ...profileData(state.users.find(u => u.id === id)) }));
+    const groups = state.groups.filter(g => g.members.includes(me.id)).map(g => ({ type: 'group', id: g.id, name: g.name, members: g.members.map(id => profiles.get(id)).filter(Boolean) }));
+    return json(res, 200, { conversations: [...direct, ...groups] });
+  }
+  if (url.pathname === '/api/social/search') return json(res, 200, { searches: state.searches });
+  return json(res, 404, { error: 'Not found' });
 }
 function hitLimit(req) {
   const ip = req.socket.remoteAddress || 'local', now = Date.now(), values = (attempts.get(ip) || []).filter(t => now - t < 10 * 60_000);
