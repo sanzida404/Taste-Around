@@ -444,8 +444,8 @@ body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-
 @media(max-width:900px){
   body.auth-pending{min-height:100vh;background:#faf9f6}
   body.auth-pending>:not(.auth-loading){visibility:hidden}
-  .auth-loading{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:#faf9f6}
-  .auth-loading img{width:82px;height:82px;object-fit:contain;transform-origin:center;animation:chefLoadingSpin 1.25s linear infinite}@keyframes chefLoadingSpin{to{transform:rotate(360deg)}}
+  body.auth-pending .auth-loading{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:#faf9f6}
+  body.auth-pending .auth-loading img{width:82px;height:82px;object-fit:contain;transform-origin:center;animation:chefLoadingSpin 1.25s linear infinite}@keyframes chefLoadingSpin{to{transform:rotate(360deg)}}
 }
 @media(max-width:900px) and (prefers-reduced-motion:reduce){.auth-loading img{animation:none}}
 @media(max-width:380px){
