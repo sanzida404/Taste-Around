@@ -500,3 +500,15 @@ body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-
   .grid{grid-template-columns:minmax(0,1fr)}
   .related-foods{grid-template-columns:minmax(0,1fr)}
 }
+/* Compact Android header controls so the sign-in action stays inside narrow viewports. */
+@media(max-width:380px){
+  header.top .wrap{height:52px!important;padding-inline:6px!important;gap:4px!important}
+  header.top .mobile-menu-toggle{width:32px;height:32px;padding:6px}
+  header.top .logo{min-width:0;flex:1 1 auto;gap:3px!important;overflow:hidden}
+  header.top .logo-mark{width:26px!important;height:26px!important;flex:0 0 26px!important}
+  header.top .logo-word{font-size:.87rem!important;letter-spacing:-.02em}
+  header.top .tools{min-width:0;flex:none;gap:3px}
+  header.top .tools select{min-width:0;width:51px;flex:0 0 51px;padding:5px 2px!important;font-size:.68rem!important}
+  header.top .tools .theme-toggle{width:29px;height:30px;flex:0 0 29px}
+  header.top .tools a.pill{min-width:0;min-height:30px!important;padding:4px 6px!important;font-size:.7rem!important}
+}
