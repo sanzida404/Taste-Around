@@ -11,16 +11,65 @@ if (fs.existsSync(envPath)) for (const line of fs.readFileSync(envPath, 'utf8').
   if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^(['"])(.*)\1$/, '$2');
 }
 const PORT = Number(process.env.PORT || 3000);
-const APP_URL = (process.env.APP_BASE_URL || `http://localhost:${PORT}`).replace(/\/$/, '');
+const DEPLOYMENT_URL = process.env.APP_BASE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : `http://localhost:${PORT}`);
+const APP_URL = DEPLOYMENT_URL.replace(/\/$/, '');
 const DB_FILE = path.join(root, '.auth-store.json');
-const challenges = new Map();
-const pendingAccounts = new Map();
+let requestState = null;
+let challenges = new Map();
+let pendingAccounts = new Map();
 const attempts = new Map();
 const scrypt = (password, salt) => new Promise((resolve, reject) => crypto.scrypt(password, salt, 64, (e, key) => e ? reject(e) : resolve(key.toString('hex'))));
 const randomToken = () => crypto.randomBytes(32).toString('base64url');
 const digest = value => crypto.createHash('sha256').update(value).digest('hex');
-const db = () => { let value; try { value = JSON.parse(fs.readFileSync(DB_FILE, 'utf8')); } catch { value = { users: [], sessions: {} }; } for (const [key, fallback] of Object.entries({ users: [], sessions: {}, posts: [], follows: [], messages: [], groups: [], notifications: [], searches: {}, demoDismissed: false })) if (value[key] === undefined) value[key] = fallback; return value; };
-const save = value => fs.writeFileSync(DB_FILE, JSON.stringify(value, null, 2), { mode: 0o600 });
+const emptyState = () => ({ users: [], sessions: {}, posts: [], follows: [], messages: [], groups: [], notifications: [], searches: {}, demoDismissed: false, challenges: {}, pendingAccounts: {} });
+const normalizeState = value => { value ||= emptyState(); for (const [key, fallback] of Object.entries(emptyState())) if (value[key] === undefined) value[key] = fallback; return value; };
+const db = () => {
+  if (requestState) return requestState;
+  let value;
+  try { value = JSON.parse(fs.readFileSync(DB_FILE, 'utf8')); } catch { value = emptyState(); }
+  return normalizeState(value);
+};
+const save = value => {
+  if (requestState) { requestState = normalizeState(value); return; }
+  fs.writeFileSync(DB_FILE, JSON.stringify(normalizeState(value), null, 2), { mode: 0o600 });
+};
+const redisConfig = () => ({
+  url: process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL || '',
+  token: process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN || ''
+});
+async function redisCommand(command) {
+  const { url, token } = redisConfig();
+  if (!url || !token) throw Error('Vercel database is not configured. Add an Upstash Redis integration to this project.');
+  const response = await fetch(url, { method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' }, body: JSON.stringify(command) });
+  const result = await response.json();
+  if (!response.ok || result.error) throw Error('The Vercel database request failed. Check the Upstash Redis connection.');
+  return result.result;
+}
+const stateKey = () => `taste-around:${process.env.VERCEL_ENV || 'production'}:state`;
+const lockKey = () => `${stateKey()}:lock`;
+async function withVercelState(req, res) {
+  const lockToken = randomToken(), deadline = Date.now() + 50_000;
+  let locked = false;
+  while (Date.now() < deadline) {
+    const acquired = await redisCommand(['SET', lockKey(), lockToken, 'NX', 'PX', 65_000]);
+    if (acquired === 'OK') { locked = true; break; }
+    await new Promise(resolve => setTimeout(resolve, 125 + Math.floor(Math.random() * 125)));
+  }
+  if (!locked) return json(res, 503, { error: 'The service is busy. Please try again shortly.' });
+  try {
+    const stored = await redisCommand(['GET', stateKey()]);
+    requestState = normalizeState(stored ? JSON.parse(stored) : emptyState());
+    challenges = new Map(Object.entries(requestState.challenges));
+    pendingAccounts = new Map(Object.entries(requestState.pendingAccounts));
+    await handle(req, res);
+    requestState.challenges = Object.fromEntries(challenges);
+    requestState.pendingAccounts = Object.fromEntries(pendingAccounts);
+    await redisCommand(['SET', stateKey(), JSON.stringify(requestState)]);
+  } finally {
+    requestState = null;
+    await redisCommand(['EVAL', 'if redis.call("get", KEYS[1]) == ARGV[1] then return redis.call("del", KEYS[1]) else return 0 end', 1, lockKey(), lockToken]).catch(() => {});
+  }
+}
 const json = (res, status, body) => { res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(JSON.stringify(body)); };
 const page = (res, status, title, body) => { res.writeHead(status, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }); res.end(`<!doctype html><html lang="en" data-theme="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · Taste Around</title><script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('tv_theme'))||'light'}catch{}</script><style>*{box-sizing:border-box}body{margin:0;background:#e9eee9;color:#18372e;font:16px/1.55 system-ui;min-height:100vh;display:grid;place-items:center;padding:18px}.box{width:min(500px,100%);background:#fffefa;color:#25352f;padding:30px clamp(22px,6vw,38px);border:1px solid #d9dfd9;border-radius:20px;margin:auto;box-shadow:0 18px 55px #10261d24}.brand{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0 auto 22px;color:#18372e;text-decoration:none;font:700 1.65rem Georgia,serif}.brand img{width:76px;height:76px;object-fit:contain;animation:chefTurn 1.1s cubic-bezier(.2,.8,.2,1) both}.brand b{color:#df7908}h1{color:#18372e;font:700 clamp(1.55rem,5vw,2rem)/1.2 Georgia,serif;margin:0 0 14px}.notice{padding:12px 14px;border-radius:11px;background:#f5e8cc;color:#60420e;margin:14px 0}p{margin:12px 0 18px}button{background:#df7908;color:white;border:0;border-radius:9px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;margin:8px 8px 0 0}.no{background:#586a61}a{color:#a85400}@keyframes chefTurn{0%{opacity:0;transform:rotate(-24deg) scale(.75)}55%{opacity:1;transform:rotate(372deg) scale(1.08)}78%{transform:rotate(354deg) scale(1)}100%{transform:rotate(360deg) scale(1)}}html[data-theme="dark"] body{background:#111915;color:#e4ece7}html[data-theme="dark"] .box{background:#20342b;color:#e4ece7;border-color:#3c5549;box-shadow:0 18px 55px #0006}html[data-theme="dark"] h1,html[data-theme="dark"] .brand{color:#f0f3ed}html[data-theme="dark"] .notice{background:#46391f;color:#f7dfad;border:1px solid #67562c}html[data-theme="dark"] a{color:#f0b75c}@media(max-width:520px){body{padding:14px}.box{padding:24px 20px;border-radius:16px}.brand img{width:66px;height:66px}.brand{font-size:1.45rem;margin-bottom:18px}form button{width:100%;margin-right:0}}</style><main class="box"><a class="brand" href="/index.html"><img src="/assets/chef-mark-cream.png" alt="Taste Around chef"><span>Taste <b>Around</b></span></a><h1>${title}</h1>${body}</main><script>document.querySelector(".brand img").src=document.documentElement.dataset.theme==="dark"?"/assets/chef-mark-cream.png":"/assets/chef-mark.png"</script></html>`); };
 const readBody = (req, limit = 20_000) => new Promise((resolve, reject) => { let raw = ''; req.on('data', chunk => { raw += chunk; if (raw.length > limit) { reject(Error('Request too large')); req.destroy(); } }); req.on('end', () => { try { resolve(req.headers['content-type']?.includes('application/x-www-form-urlencoded') ? Object.fromEntries(new URLSearchParams(raw)) : JSON.parse(raw || '{}')); } catch { reject(Error('Invalid request')); } }); req.on('error', reject); });
@@ -157,6 +206,7 @@ async function handleApi(req, res, url) {
 
 async function handle(req, res) {
   const url = new URL(req.url, APP_URL);
+  if (url.pathname.startsWith('/api/auth-pages/')) url.pathname = `/auth/${url.pathname.slice('/api/auth-pages/'.length)}`;
   try {
     if (url.pathname.startsWith('/api/')) return await handleApi(req, res, url);
     if (url.pathname === '/auth/decision' && req.method === 'GET') {
@@ -193,8 +243,21 @@ async function handle(req, res) {
     fs.createReadStream(file).pipe(res);
   } catch (error) { console.error(error); if (!res.headersSent) json(res, 400, { error: error.message || 'Request failed.' }); else res.end(); }
 }
-http.createServer(handle).listen(PORT, () => {
-  console.log(`Taste Around is running at http://localhost:${PORT}`);
-  console.log(`Unosend configured: ${Boolean(process.env.UNOSEND_API_KEY && (process.env.UNOSEND_FROM || process.env.UNOSEND_FROM_EMAIL))}`);
-  console.log('SMS delivery provider: not configured (Abstract Phone Validation does not send SMS).');
-});
+async function vercelHandler(req, res) {
+  try { await withVercelState(req, res); }
+  catch (error) {
+    console.error(error);
+    if (!res.headersSent) json(res, 503, { error: 'The service is temporarily unavailable. Check the Vercel database configuration and try again.' });
+    else res.end();
+  }
+}
+
+if (require.main === module) {
+  http.createServer(handle).listen(PORT, () => {
+    console.log(`Taste Around is running at http://localhost:${PORT}`);
+    console.log(`Unosend configured: ${Boolean(process.env.UNOSEND_API_KEY && (process.env.UNOSEND_FROM || process.env.UNOSEND_FROM_EMAIL))}`);
+    console.log('SMS delivery provider: not configured (Abstract Phone Validation does not send SMS).');
+  });
+}
+
+module.exports = { handle, vercelHandler };

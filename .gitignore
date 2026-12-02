@@ -1,2 +1,6 @@
 .env
+.env.*
+!.env.example
 .auth-store.json
+.vercel
+node_modules

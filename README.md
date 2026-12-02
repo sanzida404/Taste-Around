@@ -49,6 +49,22 @@ The README records these roles so the collaboration is clear. Git commits should
 
 Use `node server.js` for account and API features. A static-only server such as Live Server cannot run the Node authentication endpoints.
 
+## Deploy to Vercel
+
+The repository is configured to deploy the existing HTML, CSS, JavaScript, data, and assets as static files. `/api/*` is handled by a Vercel Node.js Function, while email confirmation and sign-in links under `/auth/*` are routed to that same function. The website UI is shared with the local version.
+
+Before the first production deployment:
+
+1. Import this Git repository into Vercel and use the repository root as the project root. Select **Other** as the framework preset; there is no build command and the output directory is `.`.
+2. In the Vercel project's **Storage** page, create/connect an Upstash Redis database. Its REST URL and token must be available to the function as `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (the code also accepts `KV_REST_API_URL` and `KV_REST_API_TOKEN`).
+3. Add `APP_BASE_URL` with the production HTTPS domain, for example `https://your-project.vercel.app`, scoped to **Production**. Previews use their own Vercel deployment URL unless you set a Preview value too.
+4. Add `UNOSEND_API_KEY` and `UNOSEND_FROM` as Vercel environment variables if email verification should work. Do not commit real values or put them in browser files.
+5. Redeploy after adding the variables. Preview and production records are kept separately.
+
+Vercel stores account, session, post, and messaging data in Redis. The ignored local `.auth-store.json` is not uploaded or migrated, so local accounts and activity will not appear in the new deployment. A connected Redis database is required before using API/account features; the static pages can still be served without it.
+
+For future development, continue editing the same HTML/CSS/JS files. Keep API secrets in local `.env` for development and in Vercel's Environment Variables for deployment. Add database migrations or a more structured production database if the app grows beyond this single-document store.
+
 ## Email and phone verification
 
 The server reads credentials from `.env`. Never put API keys in browser JavaScript or commit `.env` to Git.
@@ -82,5 +98,5 @@ For confirmation links to open on a phone, deploy the app or expose it through a
 
 - Some catalogue entries are food and place guides, not verified vendors or claims about a particular stall's menu.
 - Some foods use an illustrated fallback when a suitable image is unavailable.
-- Account storage is intended for local development. A public deployment needs a production database, HTTPS, backups, and operational monitoring.
+- Local account storage uses `.auth-store.json`; Vercel uses the connected Redis store.
 - `.env` and `.auth-store.json` contain local credentials or account data and must stay out of public commits; `.gitignore` excludes them.
