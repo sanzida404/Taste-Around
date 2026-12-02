@@ -51,7 +51,7 @@ Use `node server.js` for account and API features. A static-only server such as 
 
 ## Deploy to Vercel
 
-The repository is configured to deploy the existing HTML, CSS, JavaScript, data, and assets as static files. `/api/*` is handled by a Vercel Node.js Function, while email confirmation and sign-in links under `/auth/*` are routed to that same function. The website UI is shared with the local version.
+The repository is configured to deploy the existing HTML, CSS, JavaScript, data, and assets as static files. Vercel rewrites `/api/*` and email confirmation/sign-in paths under `/auth/*` to one Node.js Function at `/api/handler`; that function dispatches requests to the existing backend routes. The website UI is shared with the local version.
 
 Before the first production deployment:
 
