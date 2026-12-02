@@ -203,6 +203,7 @@ nav.main .nav-group{display:flex;align-items:stretch}
 /* Dark mode keeps text, controls, labels, and inline icons readable together. */
 body[data-theme="dark"]{background:#111915;color:#e3ebe6}
 body[data-theme="dark"] a:not(.btn):not(.logo):not(.nav-trigger){color:#a8d5bd}
+body[data-theme="dark"] .review-rating label{color:#f4f2ea}
 body[data-theme="dark"] .card h3,body[data-theme="dark"] .panel h2,body[data-theme="dark"] .panel h3,body[data-theme="dark"] .social-post b,body[data-theme="dark"] .conv b{color:#edf3ef}
 body[data-theme="dark"] .ui-icon,body[data-theme="dark"] .nav-icon,body[data-theme="dark"] .nav-label{color:#f4f2ea}
 body[data-theme="dark"] .food-photo{background:#26372e}
@@ -409,3 +410,49 @@ header.top .logo-word{font-size:1.9rem!important;line-height:1!important}
 body[data-theme="dark"] .country-option{background:#1b2721!important;color:#e3ebe6!important;border-bottom-color:#34423b!important}
 body[data-theme="dark"] .country-option:hover,body[data-theme="dark"] .country-option:focus-visible{background:#2b4036!important;color:#fff!important}
 body[data-theme="dark"] #place-country option{background:#141e19;color:#e3ebe6}
+
+/* Mobile-only section drawer; desktop navigation remains unchanged. */
+.mobile-menu-toggle{display:none}
+.mobile-drawer-backdrop[hidden]{display:none}
+.mobile-drawer-backdrop{position:fixed;inset:0;background:rgba(9,18,14,.52);z-index:119}
+.mobile-drawer{position:fixed;z-index:120;left:0;top:0;bottom:0;width:min(310px,84vw);padding:calc(16px + env(safe-area-inset-top)) 14px calc(16px + env(safe-area-inset-bottom));overflow-y:auto;background:var(--ivory);color:var(--text);border-right:1px solid var(--border);box-shadow:12px 0 35px #0002;transform:translateX(-105%);visibility:hidden;transition:transform .24s ease,visibility .24s}
+.mobile-drawer.open{transform:translateX(0);visibility:visible}
+.mobile-drawer-heading{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 14px;margin-bottom:8px;border-bottom:1px solid var(--border);font:700 1.15rem Georgia,serif;color:var(--green)}
+.mobile-drawer-heading button{border:0;background:transparent;color:var(--muted);font-size:1.8rem;line-height:1;cursor:pointer}
+.mobile-drawer>a{display:flex;align-items:center;gap:13px;min-height:48px;padding:9px 11px;border-radius:10px;color:var(--text);font-weight:550}
+.mobile-drawer>a>span{display:grid;place-items:center;width:28px;height:28px;flex:none;font-size:1.18rem}
+.mobile-drawer>a.active,.mobile-drawer>a:hover{background:var(--surface);color:var(--green)}
+body[data-theme="dark"] .mobile-drawer{background:#1b2721;color:#e3ebe6;border-color:#34423b}
+body[data-theme="dark"] .mobile-drawer-heading{color:#f4f2ea;border-color:#34423b}
+body[data-theme="dark"] .mobile-drawer>a{color:#e3ebe6}
+body[data-theme="dark"] .mobile-drawer>a.active,body[data-theme="dark"] .mobile-drawer>a:hover{background:#2b4036;color:#f4f2ea}
+@media(max-width:900px){
+  .mobile-menu-toggle{display:grid;place-items:center;flex:none;width:38px;height:38px;padding:7px;border:1px solid #ffffff35;border-radius:9px;background:#ffffff12;color:#fff;cursor:pointer}
+  .mobile-menu-toggle svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+  .bottom{display:none!important}
+  .mobile-more-menu{display:none!important}
+  header.top .wrap{gap:8px!important}
+}
+@media(max-width:380px){
+  .mobile-menu-toggle{width:34px;height:34px}
+  header.top .wrap{gap:5px!important;padding-inline:7px!important}
+  header.top .logo-word{font-size:1rem!important}
+}
+
+/* Mobile auth waits behind a chef-only loading screen while the session is checked. */
+.auth-loading{display:none}
+@media(max-width:900px){
+  body.auth-pending{min-height:100vh;background:#faf9f6}
+  body.auth-pending>:not(.auth-loading){visibility:hidden}
+  .auth-loading{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:#faf9f6}
+  .auth-loading img{width:82px;height:82px;object-fit:contain;transform-origin:center;animation:chefTurn 1.05s cubic-bezier(.2,.8,.3,1) both}
+}
+@media(max-width:900px) and (prefers-reduced-motion:reduce){.auth-loading img{animation:none}}
+@media(max-width:380px){
+  header.top .logo-mark{width:30px!important;height:30px!important;flex-basis:30px!important}
+  header.top .logo-word{font-size:.92rem!important}
+  header.top .tools{gap:3px}
+  header.top .tools select{width:58px;flex-basis:58px}
+  header.top .tools .theme-toggle{width:30px}
+  header.top .tools a.pill{padding:6px 7px;font-size:.78rem}
+}
