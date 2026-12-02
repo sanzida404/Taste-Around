@@ -1,102 +1,116 @@
 # Taste Around
 
-Taste Around brings the world of street food closer to home. Explore local favourites and dishes from different countries, try recipes in your own kitchen, and learn about the cultures behind the food.
+**Live website:** [https://taste-around.vercel.app](https://taste-around.vercel.app)
 
-It is also a place for food lovers to share thoughts and reviews, exchange experiences, connect with one another, and enjoy conversations around food.
+## About
 
-> Good food is even better when it is shared.
+Have you ever craved street food from another part of the world and wished you could enjoy it right from your home? We know that feeling! Sometimes, finding those unique flavors isn't easy, but that's exactly why we created **Taste Around**.
+
+Taste Around brings the world of street food closer to you. From popular local favorites to exciting dishes from different countries, you can explore a variety of street food recipes and try making them in your own kitchen. Discover new flavors, learn about different food cultures, and bring a little taste of the world to your home.
+
+And there's more! Taste Around isn't just about food and recipes. It's also a place for food lovers to come together. Share your thoughts, write reviews, exchange experiences, connect with others, and enjoy conversations with people who share the same love for food.
+
+Because good food is even better when it's shared!
 
 **Taste Around — Discover new flavors, explore different cultures, and share your love for street food with the world.**
 
-## What you can do
+## Project team
 
-- Explore street foods, recipes, countries, and food cultures.
-- Search the map by country and area.
-- Save foods, plan recipes, and keep a food journey passport.
-- Share food posts and reviews with the community.
-- Follow members and message each other when the follow is mutual.
-- Use the site on desktop and mobile, with light and dark themes.
+| Role | Name | ID | Contribution |
+| --- | --- | --- | --- |
+| Project developer | Sanzida Islam | 2023100000447 | Builds the website, implements changes, maintains the codebase, and manages Git pushes and releases. |
+| Project idea and reviewer | Nurshat Jahan | 2023100000471 | Contributed the original project idea and reviews the website and proposed changes. |
 
-## Collaboration and contributions
+## Features
 
-This is a collaboration with distinct roles:
+- Explore foods, recipes, countries, and food cultures.
+- Search and explore street-food locations on an interactive world map.
+- View food details, ingredients, cooking instructions, and related foods.
+- Save foods, build a shopping list, find recipes from available ingredients, and track cooking activity in My Kitchen.
+- Keep a local food journey passport and recently viewed items.
+- Post in the community, follow members, receive notifications, and message mutual connections.
+- Submit food ratings and reviews. Reviews are stored on the current device and are user-submitted, not verified.
+- Use a responsive desktop and Android layout with a mobile sections drawer.
+- Sign up and sign in using email verification links.
 
-- **Project owner and developer:** built the website, implements changes, maintains the codebase, and manages Git pushes and releases.
-- **Project idea and reviewer:** contributed the original project idea and reviews the website and proposed changes.
+## Project contributors and current limits
 
-The README records these roles so the collaboration is clear. Git commits should reflect who actually made each code change. The project owner manages pushes; a contributor who makes code changes should author their own commit, and review feedback can be acknowledged in the related pull request or commit notes.
+- Food catalogue entries include curated/demo data and food-place guides; they do not guarantee a vendor or a particular stall's menu.
+- Saved items, preferences, cooking activity, and submitted reviews use browser storage on the current device. Account and community data use the backend database.
+- Email verification uses Unosend. Phone number validation does not send SMS or OTP codes; a separate SMS delivery provider is needed for phone verification.
+- The sign-in and sign-up page is intentionally displayed in light theme.
 
 ## Technology
 
-- HTML, CSS, and JavaScript for the web app.
-- Node.js for the local web server and authentication endpoints.
-- JSON files for the current food and country catalogue.
-- Local account storage for this development version.
+- HTML, CSS, and browser JavaScript
+- Node.js backend and Vercel Functions
+- Upstash Redis for deployed account and community data
+- JSON files for the food and country catalogue
+- Leaflet for interactive maps
 
-## Run locally in VS Code
+## Run locally
 
-1. Install Node.js 18 or later.
-2. Open this project folder in VS Code.
-3. Open **Terminal → New Terminal**. The terminal should start in the project folder; if it does not, use **Terminal → New Terminal** after opening the folder itself.
-4. Copy `.env.example` to `.env` and configure email credentials if you want to try email verification.
-5. Run:
+1. Install Node.js 20 or later.
+2. Open this repository folder in VS Code.
+3. Copy `.env.example` to `.env` and fill in the settings needed for local development. Keep real keys in `.env`; never paste them into browser JavaScript or commit them.
+4. In the VS Code terminal, run:
 
-   ```powershell
+   ```bash
    node server.js
    ```
 
-6. Open [http://localhost:3000](http://localhost:3000).
+5. Open [http://localhost:3000](http://localhost:3000).
 
-Use `node server.js` for account and API features. A static-only server such as Live Server cannot run the Node authentication endpoints.
+Run `node server.js` to use the account and API features. A static-only server such as VS Code Live Server cannot run the Node.js API routes.
 
-## Deploy to Vercel
+## Deploy on Vercel
 
-The repository is configured to deploy the existing HTML, CSS, JavaScript, data, and assets as static files. Vercel rewrites `/api/*` and email confirmation/sign-in paths under `/auth/*` to one Node.js Function at `/api/handler`; that function dispatches requests to the existing backend routes. The website UI is shared with the local version.
+This repository is connected to Vercel. Pushes to the `main` branch trigger a production deployment. Vercel serves the website files from the repository root and runs `api/handler.js` as the Node.js Function for `/api/*` and `/auth/*` routes. No build command is required; the output directory is `.`.
 
-Before the first production deployment:
+### Required production environment variables
 
-1. Import this Git repository into Vercel and use the repository root as the project root. Select **Other** as the framework preset; there is no build command and the output directory is `.`.
-2. In the Vercel project's **Storage** page, create/connect an Upstash Redis database. The function accepts `UPSTASH_REDIS_REST_KV_REST_API_URL` and `UPSTASH_REDIS_REST_KV_REST_API_TOKEN` from the Upstash integration, as well as the standard `KV_REST_API_URL` and `KV_REST_API_TOKEN` aliases.
-3. Add `APP_BASE_URL` with the production HTTPS domain, for example `https://your-project.vercel.app`, scoped to **Production**. Previews use their own Vercel deployment URL unless you set a Preview value too.
-4. Add `UNOSEND_API_KEY` and `UNOSEND_FROM` as Vercel environment variables if email verification should work. Do not commit real values or put them in browser files.
-5. Redeploy after adding the variables. Preview and production records are kept separately.
+Add these under the Taste Around project in **Vercel → Environment Variables**. Set them for **Production**; add Preview values too if preview deployments need the same services.
 
-Vercel stores account, session, post, and messaging data in Redis. The ignored local `.auth-store.json` is not uploaded or migrated, so local accounts and activity will not appear in the new deployment. A connected Redis database is required before using API/account features; the static pages can still be served without it.
+| Variable | Purpose | Type |
+| --- | --- | --- |
+| `UPSTASH_REDIS_REST_KV_REST_API_URL` | Upstash Redis REST endpoint | Secret/config from the Upstash integration |
+| `UPSTASH_REDIS_REST_KV_REST_API_TOKEN` | Upstash Redis access token | Secret |
+| `APP_BASE_URL` | Public production URL used in account links; set to `https://taste-around.vercel.app` | Config |
+| `UNOSEND_API_KEY` | Sends email verification and sign-in messages | Secret |
+| `UNOSEND_FROM` | Sender on a domain verified with Unosend, e.g. `Taste Around <hello@yourdomain.com>` | Config |
 
-For future development, continue editing the same HTML/CSS/JS files. Keep API secrets in local `.env` for development and in Vercel's Environment Variables for deployment. Add database migrations or a more structured production database if the app grows beyond this single-document store.
+Do not commit API keys or tokens. The Upstash integration may expose its standard aliases (`KV_REST_API_URL`, `KV_REST_API_TOKEN`, and other supported Upstash names); keep these values in Vercel, not in frontend files.
 
-## Email and phone verification
+### Publish an update
 
-The server reads credentials from `.env`. Never put API keys in browser JavaScript or commit `.env` to Git.
+1. Save your changes in VS Code.
+2. In the terminal, stage the files you intend to publish, create a commit, and push it to `main`:
 
-### Email
+   ```bash
+   git add README.md
+   git commit -m "Update project README"
+   git push origin main
+   ```
 
-Email verification uses [Unosend](https://unosend.co/). Configure `UNOSEND_API_KEY` and `UNOSEND_FROM` in `.env`; the sender address must be verified with the email provider.
+3. Open **Vercel → Taste Around → Deployments** and wait for the new deployment to show **Ready**.
+4. Visit [https://taste-around.vercel.app](https://taste-around.vercel.app) to view the production site.
 
-### Phone numbers
+To deploy code changes as well as documentation, stage those files too—for example, `git add README.md server.js`. A README-only push updates the project documentation and triggers a deployment, but it does not publish other uncommitted code changes.
 
-`ABSTRACT_PHONE_VALIDATION_API_KEY` is for Abstract Phone Validation. It can validate a phone number and carrier, but it does **not** send SMS or OTP codes. Phone verification cannot deliver a code until a separate SMS delivery provider is configured. Do not expect the Abstract key by itself to send messages.
-
-For confirmation links to open on a phone, deploy the app or expose it through a secure public HTTPS URL and set `APP_BASE_URL` to that URL. A localhost link only works on the same computer.
+After changing environment variables, redeploy so the new deployment can use them. A confirmation email that was already sent keeps its original link; request a new one after updating `APP_BASE_URL`.
 
 ## Project structure
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Home page |
-| `welcome.html`, `login.html` | Onboarding and sign-in/sign-up screens |
+| `index.html`, `welcome.html`, `login.html` | Home, onboarding, and account access |
 | `explore.html`, `foods.html`, `food.html` | Map, food catalogue, and food details |
-| `community.html`, `account.html`, `messages.html` | Community, member profiles, and messaging |
-| `kitchen.html`, `passport.html` | Saved foods, cooking tools, and food journey |
-| `js/app.js` | Shared page rendering and browser-side interactions |
-| `css/style.css` | Shared layout, responsive styles, and themes |
-| `server.js` | Local Node server and authentication/API routes |
-| `data/` | Country and street-food catalogue data |
-| `assets/` | Logo, illustrations, and media used by the site |
-
-## Data and development notes
-
-- Some catalogue entries are food and place guides, not verified vendors or claims about a particular stall's menu.
-- Some foods use an illustrated fallback when a suitable image is unavailable.
-- Local account storage uses `.auth-store.json`; Vercel uses the connected Redis store.
-- `.env` and `.auth-store.json` contain local credentials or account data and must stay out of public commits; `.gitignore` excludes them.
+| `community.html`, `account.html`, `messages.html` | Community, profiles, and messaging |
+| `kitchen.html`, `passport.html` | Cooking tools and food journey |
+| `js/app.js` | Shared page rendering and browser interactions |
+| `css/style.css` | Layout, responsive styles, and themes |
+| `server.js` | Local server, auth, email, and API handling |
+| `api/handler.js` | Vercel Function entry point for backend routes |
+| `data/` | Food and country catalogue data |
+| `assets/` | Logos, illustrations, and other media |
+| `vercel.json` | Vercel function, route, and cache configuration |
